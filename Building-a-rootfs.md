@@ -17,3 +17,18 @@ pisi it --ignore-comar abcd.pisi -D /destination
 Next we need to configure the rootfs. For this, we need to first setup some requirements:
 
 mount --bind /proc /destination/proc
+
+
+Configure the package
+
+pisi cp baselayout.pyp
+pisi cp 
+
+Generate a squashfs
+mksquashfs destination  myimage.img -noappend -comp gzip -ef /tmp/lkj
+
+
+References:
+http://sudrap.org/paste/text/189282/
+http://svn.pardus.org.tr/pardus/playground/eren/pardus-openvz-howto.txt
+http://anka.pardus-linux.org/2013/rootfs-0.2/rootfs-0.2-installation
