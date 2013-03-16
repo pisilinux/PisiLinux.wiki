@@ -1,34 +1,32 @@
-Create the directory for storing your rootfs data. This could be a loop mounted dir, or just a plain directory.
+* Create the directory for storing your rootfs data. This could be a loop mounted dir, or just a plain directory. For e.g:
 
-For e.g. 
+  `mkdir /destination/`
 
-mkdir /destination/
+* Install the baselayout (contains the basics of the filesystem)
 
+  `pisi it --ignore-comar baselyout.pisi -D /destination`
 
-Install the baselayout (contains the basics of the filesystem)
+* Install all the pisis you need (replace abcd.pisi with yours)
 
-pisi it --ignore-comar baselyout.pisi -D /destination
+  `pisi it --ignore-comar abcd.pisi -D /destination`
 
-Install all the pisis you need (replace abcd.pisi with yours)
+* Next we need to configure the rootfs. For this, we need to first setup some requirements:
 
-pisi it --ignore-comar abcd.pisi -D /destination
+  `mount --bind /proc /destination/proc`
 
+* Configure the package
 
-Next we need to configure the rootfs. For this, we need to first setup some requirements:
+  `pisi cp baselayout.pyp`
 
-mount --bind /proc /destination/proc
+  `pisi cp`
 
+* Generate a squashfs
 
-Configure the package
+  `mksquashfs destination  myimage.img -noappend -comp gzip -ef /tmp/lkj`
 
-pisi cp baselayout.pyp
-pisi cp 
+***
+**References:**
 
-Generate a squashfs
-mksquashfs destination  myimage.img -noappend -comp gzip -ef /tmp/lkj
-
-
-References:
-http://sudrap.org/paste/text/189282/
-http://svn.pardus.org.tr/pardus/playground/eren/pardus-openvz-howto.txt
-http://anka.pardus-linux.org/2013/rootfs-0.2/rootfs-0.2-installation
+* http://sudrap.org/paste/text/189282/
+* http://svn.pardus.org.tr/pardus/playground/eren/pardus-openvz-howto.txt
+* http://anka.pardus-linux.org/2013/rootfs-0.2/rootfs-0.2-installation
