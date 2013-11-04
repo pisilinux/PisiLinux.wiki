@@ -1,1 +1,1 @@
-![mm](https://lh4.googleusercontent.com/BEaT0lDdMNNibbETHb-9N9Vtbg9_Jtav8x51lQuvin4=w310-h212-p-no) :: Serdar Soytetir :: Team captain, project management, development, packaging
+![mm](http://www.flags.net/images/smallflags/TURK0001.GIF) :: Serdar Soytetir :: Team captain, project management, development, packaging
