@@ -1,3 +1,7 @@
+The inspiration for this project stems from the release in 2005 of Pardus Linux: a Linux operating-system with a primary focus towards Turkish users and institutions.
+
+Pardus Linux evolved not as an offshoot but as a distribution in its own right, and as result of this lack of restraint, the developers designed and integrated custom components into the core of the system.
+
 [Paket depoları (Geliştiriciler için)](https://github.com/pisilinux/PisiLinux/wiki/Paket-depolar%C4%B1)
 
 pisilinux'u chroot olarak kullanmak için kurulumdan sonra http://www.sudrap.org/paste/text/213275/ burdakileri yapın.
