@@ -6,6 +6,7 @@ Pardus Linux evolved not as an offshoot but as a distribution in its own right, 
 * Team
 
 ## User
+* Download
 * Pisi Linux installation guide
 
 ## Developers
