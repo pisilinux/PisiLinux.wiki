@@ -3,7 +3,7 @@ The inspiration for this project stems from the release in 2005 of Pardus Linux:
 Pisi Linux evolved not as an offshoot but as a distribution in its own right, and as result of this lack of restraint, the developers designed and integrated custom components into the core of the system.
 
 * [About](https://github.com/pisilinux/PisiLinux/wiki/About)
-* Team
+* [Team](https://github.com/pisilinux/PisiLinux/wiki/Team)
 
 ## Users
 * [Download](https://github.com/pisilinux/PisiLinux/wiki/Download)
