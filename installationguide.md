@@ -94,4 +94,9 @@ _system - and it's intended use. But for a generic case the example here is allo
 * If unsure, just accept the default setup and click **Next**
 
 ## Summary of proposed installation
+* Review the summary, then click **Start Installation**
+* Click **Write changes to disk** to commit the actual installation
+* An introductory slide-show will then commence while the installation takes place
 
+## All Done!
+Upon re-boot, '**Kaptan**' the desktop-greeter will launch to help you configure some basic desktop settings
