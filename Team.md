@@ -10,11 +10,11 @@ Team captain, project management, development, packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Erdinç Gültekin (circass)</font>** <br>
 Development, packaging
 
-**Osman Erkan (namso-01)** ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Osman Erkan (namso-01)</font>** <br>
 Development, packaging
 
-**Yusuf Aydemir (yusuf)** ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Yusuf Aydemir (yusuf)</font>** <br>
 Packaging
 
-**Marcin Bojara (marcin-)** ![](http://mate-desktop.org/assets/img/flags/32/Poland.png) 
+![](http://mate-desktop.org/assets/img/flags/32/Poland.png)&nbsp;&nbsp;**<font size="4">Marcin Bojara (marcin-)</font>** <br>
 Development, packaging
