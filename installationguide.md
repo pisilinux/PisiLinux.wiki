@@ -34,9 +34,64 @@ _Note: the Linux kernel will now load and some output will be displayed, before 
 ## Validate Media
 * If you wish to check the integrity of the installation media, click **Validate**, then click **Next**
 
-_Note: although this may take a little while, this step is worthwhile and recommended _
+_Note: although this may take a little while, this step is worthwhile and recommended_
 
 ## Time-Zone
 * Set date and time
 * Set region and city
 * Click **Next**
+
+## Create Regular User/s
+* Create a regular user account
+* For more options or to create additional users, click on **Advanced** (note: additional users may optionally be created post-install)
+* Click **Next**
+
+## Create Administrator
+* Create an Administrator
+* You may also costomise the host-name of your computer if you wish
+
+_Note: as the Administrator (or Superuser) has absolute privileges, it is especially important that a strong password is allocated to this account_
+
+## Partitioning Method
+**Use All Disk**
+- Installer will partition disk automatically. Any existing data will be lost
+
+**Shrink Current System**
+- Shrink an existing Windows (or other OS) partition to make room for Pisi Linux. Ensure existing data is 
+backed up as a precaution
+
+**Use Free Space**
+- Installer will use available free space
+
+**Manual Partitioning**
+- As the other methods are either automatic or guided, a (basic) manual partitioning example will be outlined in the following slides 
+
+## File-System Type
+* Click on free space
+* Click **Create**
+* Choose **Standard**
+* Click **Partition**
+
+## File-System Mount-points
+* Click on the **USE** field and select / (this will be the 'root' file-system)
+* Leave **file-system** as **ext4** if unsure
+* Adjust partition size using either the slider, up-down arrows, or enter a value directly
+* Click **force to be a primary partition**
+* Click **OK**
+
+## Swap-space
+To create a 'swap' partition, follow the previous procedure (pages 11 & 12) but ignore the **USE** step
+
+_Note: 'Swap-space' is the term for swapping pages of memory from RAM to a predetermined area of a hard disk. This is performed, for instance, when RAM becomes full: data for lower priority tasks is 'demoted' from RAM, to hard disk 'swap space' As there are a few variables, you should tailor swap to your specific _
+_system - and it's intended use. But for a generic case the example here is allocating 2GB swap for a machine with 2GB of RAM, plenty of HD space and general computing_
+
+## Commit Partition Setup
+* When you have finished partitioning click **Next**
+* A warning will advise you that the partition setup will now be written to disk. Click **Format** to proceed
+* Click **Next**
+
+## Boot-loader
+* If unsure, just accept the default setup and click **Next**
+
+## Summary of proposed installation
+
