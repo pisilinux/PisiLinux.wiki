@@ -37,4 +37,26 @@ Packaging, social media, promotion, pisilinuxworld admin
 ![](http://mate-desktop.org/assets/img/flags/32/Spain.png)&nbsp;&nbsp;**<font size="4">Paula M ª</font>** <br>
 Artwork
 
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Onur Aslan</font>** <br>
+Artwork
 
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Kamil Atlı</font>** <br>
+Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Burak Fazıl Ertürk (BlackSEA-)</font>** <br>
+Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ertuğrul Erata</font>** <br>
+Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Russia.png)&nbsp;&nbsp;**<font size="4">Nikolay Semenov (tribunal)</font>** <br>
+Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan Gronewold (groni)</font>** <br>
+Packaging, pisilinuxworld forum admin, social media, promotion
+
+![](http://mate-desktop.org/assets/img/flags/32/India.png)&nbsp;&nbsp;**<font size="4">Ganesh Iyer (pisiganesh)</font>** <br>
+Packaging
+
+## Translators
+The dedicated team of translators can be found [here](https://www.transifex.com/projects/p/PiSiLinux/)
