@@ -18,3 +18,6 @@ Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Poland.png)&nbsp;&nbsp;**<font size="4">Marcin Bojara (marcin-)</font>** <br>
 Development, packaging
+
+## Contributors
+Pisi Linux continues to improve and develop thanks to the tireless efforts of the following fine people.
