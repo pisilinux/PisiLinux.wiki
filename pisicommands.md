@@ -1,4 +1,4 @@
-## An overview of pisi usage on the command line
+## An overview of Pisi on the command line
 
 ### Adding repository
 ``pisi add-repo repo-address http://repo.address.com/repo/directory/pisi-index.xml``
