@@ -2,10 +2,10 @@
 
 ### Adding repository
 ``pisi add-repo repo-address http://repo.address.com/repo/directory/pisi-index.xml``
-<br>
+<br><br>
 local adress: /home/example/pisi/repo/pisi-index.xml<br>
 web adress: http://example.com/pisi/repo/pisi-index.xml
-<br>
+<br><br>
 _Note: Default name for repository index file is pisi-index.xml, but compressing it as pisi-index.xml.bz2 can_
 _also be used in order to prevent high bandwidth usage._
 
