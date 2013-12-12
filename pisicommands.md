@@ -1,0 +1,14 @@
+## An overview of pisi usage on the command line
+
+* Adding repository
+``pisi add-repo repo-address http://repo.address.com/repo/directory/pisi-index.xml``
+
+local adress: /home/example/pisi/repo/pisi-index.xml
+web adress: http://example.com/pisi/repo/pisi-index.xml
+
+_Note: Default name for repository index file is pisi-index.xml, but compressing it as pisi-index.xml.bz2 can_
+_also be used in order to prevent high bandwidth usage._
+
+* Removing Repositories
+remove-repo command with repo-name parameter is used in order to remove repositories.
+``pisi remove-repo repo-name``
