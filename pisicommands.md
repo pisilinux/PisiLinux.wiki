@@ -42,3 +42,9 @@ installed by separating the package names by a space.<br>
 Installing just one package without installing all the upgradable packages available<br>
 ``pisi install package-name –ignore-safety`` or ``pisi it package-name –ignore-safety``
 
+###Removing packages
+Remove command with package-name parameter is used in order to remove packages. Multiple packages can
+be removed by separating the package names by a space.<br>
+``pisi remove package-name`` or ``pisi rm package-name``<br>
+``pisi remove package-name1 package-name2`` or ``pisi rm package-name1 package-name2``
+
