@@ -49,7 +49,7 @@ Packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ertuğrul Erata</font>** <br>
 Packaging
 
-![](http://mate-desktop.org/assets/img/flags/32/Russia.png)&nbsp;&nbsp;**<font size="4">Nikolay Semenov (tribunal)</font>** <br>
+![](http://mate-desktop.org/assets/img/flags/32/Russian%20Federation.png)&nbsp;&nbsp;**<font size="4">Nikolay Semenov (tribunal)</font>** <br>
 Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan Gronewold (groni)</font>** <br>
