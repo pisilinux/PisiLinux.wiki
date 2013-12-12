@@ -12,8 +12,10 @@ Pardus Linux evolved not as an offshoot but as a distribution in its own right, 
 ## Developers
 * [Howto join the team] (https://github.com/pisilinux/PisiLinux/wiki/Jointheteam)
 * [Howto setup Github] (https://github.com/pisilinux/PisiLinux/wiki/Githubsetup)
+* [Howto add files to Pisi Linux Github] (https://github.com/pisilinux/PisiLinux/wiki/Addfilesgithub)
 
 
+## Turkish
 [Paket depoları (Geliştiriciler için)](https://github.com/pisilinux/PisiLinux/wiki/Paket-depolar%C4%B1)
 
 pisilinux'u chroot olarak kullanmak için kurulumdan sonra http://www.sudrap.org/paste/text/213275/ burdakileri yapın.
