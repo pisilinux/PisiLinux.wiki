@@ -19,7 +19,11 @@ list-repo command is used in order to list which repositories are available.<br>
 
 ### Updating Repositories
 update-repo command is used in order to update all available repositories.<br>
-``pisi update-repo`` or ``pisi ur``
+``pisi update-repo repo-name`` or ``pisi ur repo-name``<br>
+One or more repo-name parameters can be used in order to update proper repositories.
+
+
+
 
 
 
