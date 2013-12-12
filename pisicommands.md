@@ -11,10 +11,15 @@ _also be used in order to prevent high bandwidth usage._
 
 ### Removing Repositories
 remove-repo command with repo-name parameter is used in order to remove repositories.<br>
-``pisi remove-repo repo-name``
+``pisi remove-repo repo-name`` 
 
 ### Listing Repositories
 list-repo command is used in order to list which repositories are available.<br>
-``pisi list-repo``
+``pisi list-repo`` or ``pisi lr``
+
+### Updating Repositories
+update-repo command is used in order to update all available repositories.<br>
+``pisi update-repo`` or ``pisi ur``
+
 
 
