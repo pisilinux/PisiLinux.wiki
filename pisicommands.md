@@ -10,7 +10,7 @@ _Note: Default name for repository index file is pisi-index.xml, but compressing
 _also be used in order to prevent high bandwidth usage._
 
 ### Removing Repositories
-remove-repo command with repo-name parameter is used in order to remove repositories.<br>
+Remove-repo command with repo-name parameter is used in order to remove repositories.<br>
 ``pisi remove-repo repo-name`` 
 
 ### Listing Repositories
@@ -18,16 +18,27 @@ list-repo command is used in order to list which repositories are available.<br>
 ``pisi list-repo`` or ``pisi lr``
 
 ### Updating Repositories
-update-repo command is used in order to update all available repositories.<br>
+Update-repo command is used in order to update all available repositories.<br>
 ``pisi update-repo`` or ``pisi ur``<br><br>
 One or more repo-name parameters can be used in order to update proper repositories.<br>
 ``pisi update-repo repo-name`` or ``pisi ur repo-name``
 
 ###Listing Components
-list-components command is used in order to list all components in available repositories.<br>
+List-components command is used in order to list all components in available repositories.<br>
 ``pisi list-components``<br><br>
 One or more repo-name parameters can be used in order to list components in proper repositories.<br>
 ``pisi list-components repo-name``
 
+###Creating Repository Index
+Index command in the repo directory is used in order to create the repository index (pisi-index.xml).<br>
+``pisi index``
 
+###Installing Packages
+Install command with package-name parameter is used in order to install packages. Multiple packages can be
+installed by separating the package names by a space.<br>
+``pisi install package-name`` or ``pisi it package-name``<br>
+``pisi install package-name1 package-name2`` or ``pisi it package-name1 package-name2``<br>
+<br>
+Installing just one package without installing all the upgradable packages available<br>
+``pisi install package-name –ignore-safety`` or ``pisi it package-name –ignore-safety``
 
