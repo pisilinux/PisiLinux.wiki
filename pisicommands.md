@@ -73,3 +73,64 @@ information for multiple packages can be achieved by separating the packages nam
 ``pisi info package-name``<br>
 ``pisi info package-name1 package-name2``
 
+###Building Packages from Source
+Build command with package-address parameter is used in order to build packages from source.<br>
+``pisi build /home/example/pisi/repo/package/pspec.xml``
+
+###Building Packages from Source Repository
+Emerge command with package-name parameter is used in order to build a package and all dependencies from the source repository.<br>
+``pisi emerge package-name``
+
+###Listing Packages
+List-available command with repo-name parameter is used in order to list all packages in the proper repository<br>
+``pisi list-available repo-name``<br>
+
+List-available command is used in order to list all packages in the all repositories.<br>
+``pisi list-available``
+
+###Listing Upgrades
+List-upgrades command is used in order to list upgrades in all repositories.<br>
+``pisi list-upgrades``
+
+###Listing Upgrades from repo
+List-upgrades command with repo-name parameter is used in order to list upgrades in a proper repository.<br>
+``pisi list-upgrades repo-name``
+
+###Listing Installed Packages
+List-installed command is used in order to list installed packages.<br>
+``pisi list-installed``<br>
+
+List-installed command with repo-name parameter is used in order to list installed packages from a proper repository<br>
+``pisi list-installed repo-name``
+
+###Listing Pending Packages
+List-pending command is used for listing pending package operations.<br>
+``pisi list-pending``
+
+###Configuring Pending Packages
+Configure-pending command is be used in order to configure packages which are not already configured by COMAR<br>
+``pisi configure-pending``
+
+###Searching Packages
+``pisi search search-key1 search-key2``
+
+###Checking Packages
+Check command with package-name parameter is used for checking if the package is installed correctly.<br>
+``pisi check package-name``
+
+###Rebuilding PiSi Database
+Rebuild-db command is used in order to rebuild pisi package database.<br>
+``pisi rebuild-db``
+
+###Deleting Files in Cache
+Delete-cache command is used in order to delete files( packages, source codes etc.) stored in cache.<br>
+``pisi delete-cache``
+
+###Searching Files
+Search-file command with file-name parameter is used in order to find which package does a file belong to.<br>
+``pisi search-file /path/file``
+
+###Getting Package Relations
+Graph command with package-name parameter is used for getting package relations via graphviz.<br>
+``pisi graph package-name``
+
