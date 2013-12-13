@@ -66,3 +66,10 @@ To update all the updatable packages except firefox:<br>
 
 Similarly, if you don't want to update the packages that are part of the desktop.kde system component, do:<br>
 ``pisi upgrade -x desktop.kde``<br>
+
+###Getting Package Information
+Info command with package-name parameter is used in order to get information about a package. Getting
+information for multiple packages can be achieved by separating the packages names by a space.<br>
+``pisi info package-name``<br>
+``pisi info package-name1 package-name2``
+
