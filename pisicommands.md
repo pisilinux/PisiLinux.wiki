@@ -134,3 +134,17 @@ Search-file command with file-name parameter is used in order to find which pack
 Graph command with package-name parameter is used for getting package relations via graphviz.<br>
 ``pisi graph package-name``
 
+###Removing Locks
+Clean command is used in order to delete outdated locks.<br>
+``pisi clean``
+
+###Displaying history
+history command displays the history of installations/deinstallations/updates of packages.<br>
+``pisi history``
+
+###Getting Help
+Help command is used in order to get help about pisi.<br>
+``pisi help``<br>
+
+Help command with command-name parameter can be used for getting help about a specific command.<br>
+``pisi help command-name``
