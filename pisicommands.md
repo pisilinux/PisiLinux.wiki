@@ -52,7 +52,7 @@ be removed by separating the package names by a space.<br>
 upgrade command with package-name parameter is used in order to upgraded packages. Multiple packages
 can be upgraded by separating the package names by a space.<br>
 ``pisi upgrade package-name``<br>
-``pisi upgrade package-name1 package-name2``<br><br>
+``pisi upgrade package-name1 package-name2``<br>
 
 All available packages can be upgraded by using upgrade command without any parameters.<br>
 ``pisi upgrade``
