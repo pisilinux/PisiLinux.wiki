@@ -48,3 +48,12 @@ be removed by separating the package names by a space.<br>
 ``pisi remove package-name`` or ``pisi rm package-name``<br>
 ``pisi remove package-name1 package-name2`` or ``pisi rm package-name1 package-name2``
 
+###Upgrading Packages
+upgrade command with package-name parameter is used in order to upgraded packages. Multiple packages
+can be upgraded by separating the package names by a space.<br>
+``pisi upgrade package-name``<br>
+``pisi upgrade package-name1 package-name2``<br><br>
+
+All available packages can be upgraded by using upgrade command without any parameters.<br>
+``pisi upgrade``
+
