@@ -55,5 +55,14 @@ can be upgraded by separating the package names by a space.<br>
 ``pisi upgrade package-name1 package-name2``<br>
 
 All available packages can be upgraded by using upgrade command without any parameters.<br>
-``pisi upgrade``
+``pisi upgrade``<br>
 
+Updating just one package without updating the others<br>
+``pisi upgrade package-name –ignore-safety``
+
+###Excluding Packages from upgrade
+To update all the updatable packages except firefox:<br>
+``pisi upgrade -x firefox``<br>
+
+Similarly, if you don't want to update the packages that are part of the desktop.kde system component, do:<br>
+``pisi upgrade -x desktop.kde``<br>
