@@ -22,7 +22,7 @@ Development, packaging
 ## Contributors
 Pisi Linux continues to improve and develop thanks to the tireless efforts of the following fine people.
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Fatih Turgel</font>** <br>
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Fatih Turgel (hitaf)</font>** <br>
 Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Aydin Demirel</font>** <br>
@@ -40,7 +40,7 @@ Artwork
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Onur Aslan</font>** <br>
 Artwork
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Kamil Atlı</font>** <br>
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Kamil Atlı (suvari)</font>** <br>
 Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Burak Fazıl Ertürk (BlackSEA-)</font>** <br>
