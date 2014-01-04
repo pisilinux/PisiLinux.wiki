@@ -1,5 +1,7 @@
 * Install openshh: ``sudo pisi it openssh``
 
+* Install git: ``sudo pisi it git``
+
 * Create a github ssh-keygen: ``ssh-keygen -t rsa -C "youremailadress“``
 
 * Open the file ~/.ssh/id_rsa.pub and add the text in this file into the ssh key of your github account.
