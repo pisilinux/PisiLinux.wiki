@@ -4,12 +4,11 @@
 * This guide is based on an install of Pisi Linux 1.0 (RC v1 'Izmir').
 * The installer itself is called YALI (Yet Another Linux Installer).
 
-**Pre-requisites:**
+**Prerequisites:**
 * **64bit** processor
-* **10GB** recommended minimum space for install
-* **Obtain ISO** 
-* **Burn ISO** to either optical or USB media
-* Optical media should be 'burnt' using a slow speed
+* **12GB** recommended minimum space for install
+* **Obtain ISO** http://packages.pisilinux.org/iso/
+* **Burn ISO** to either optical or USB media (Optical media should be 'burnt' using a slow speed)
 * CLI method for bootable USB media:
 ``sudo dd bs=4M if=Pisi-Linux-Rc1-izmir-v01.iso of=/dev/sdX``
 (Replace 'X' to match your target USB drive, for example: sdb, sdc, etc ...)
@@ -19,7 +18,7 @@
 * Select language
 * Press **ENTER** to confirm
 
-_Note: The program will wait 10 seconds to receive F2 input. If no input is made within this time, it will proceed using the default (Turkish) language._
+_Note: If no selection is made within within 10 seconds, the installer will proceed - using the default (Turkish) language._
 
 ## Launch Install
 * Select **1st item** from tools menu (launch installer)
@@ -48,7 +47,7 @@ _Note: although this may take a little while, this step is worthwhile and recomm
 
 ## Create Administrator
 * Create an Administrator
-* You may also costomise the host-name of your computer if you wish
+* You may also customize the host-name of your computer if you wish
 
 _Note: as the Administrator (or Superuser) has absolute privileges, it is especially important that a strong password is allocated to this account_
 
@@ -80,10 +79,9 @@ backed up as a precaution
 * Click **OK**
 
 ## Swap-space
-To create a 'swap' partition, follow the previous procedure (pages 11 & 12) but ignore the **USE** step
+To create a 'swap' partition, repeat the partitioning example, but ignore the **USE** step and instead of ext4 file-system, select swap 
 
-_Note: 'Swap-space' is the term for swapping pages of memory from RAM to a predetermined area of a hard disk. This is performed, for instance, when RAM becomes full: data for lower priority tasks is 'demoted' from RAM, to hard disk 'swap space' As there are a few variables, you should tailor swap to your specific _
-_system - and it's intended use. But for a generic case the example here is allocating 2GB swap for a machine with 2GB of RAM, plenty of HD space and general computing_
+_Note: 'Swap-space' is the term for swapping pages of memory from RAM to a predetermined area of a hard disk. This is performed, for instance, when RAM becomes full: data for lower priority tasks is 'demoted' from RAM, to hard disk 'swap space' As there are a few variables, you should tailor swap to your specific system - and it's intended use. But just as a generic example: 2GB swap for a desktop with 2GB of RAM, plenty of HD space and general computing_
 
 ## Commit Partition Setup
 * When you have finished partitioning click **Next**
