@@ -31,6 +31,9 @@ Packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ayhan Yalçınsoy</font>** <br>
 Packaging
 
+![](http://mate-desktop.org/assets/img/flags/32/Netherlands.png)&nbsp;&nbsp;**<font size="4">Richard de Bruin</font>** <br>
+Packaging, pisilinuxworld forum admin, social media, promotion
+
 ![](http://mate-desktop.org/assets/img/flags/32/Spain.png)&nbsp;&nbsp;**<font size="4">Paula M ª</font>** <br>
 Artwork
 
