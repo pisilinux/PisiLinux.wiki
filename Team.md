@@ -7,9 +7,6 @@ Pisi Linux was founded by the following people:
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Serdar Soytetir (obsoleteman)</font>** <br>
 Team captain, project management, development, packaging
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Erdinç Gültekin (circass)</font>** <br>
-Development, packaging
-
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Osman Erkan (namso-01)</font>** <br>
 Development, packaging
 
@@ -31,12 +28,6 @@ Packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ayhan Yalçınsoy</font>** <br>
 Packaging
 
-![](http://mate-desktop.org/assets/img/flags/32/Netherlands.png)&nbsp;&nbsp;**<font size="4">Richard de Bruin (richdb)</font>** <br>
-Packaging, pisilinuxworld forum admin, social media, promotion
-
-![](http://mate-desktop.org/assets/img/flags/32/Spain.png)&nbsp;&nbsp;**<font size="4">Paula M ª</font>** <br>
-Artwork
-
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Onur Aslan</font>** <br>
 Artwork
 
@@ -49,14 +40,5 @@ Packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ertuğrul Erata (ertugrul)</font>** <br>
 Packaging
 
-![](http://mate-desktop.org/assets/img/flags/32/Russian%20Federation.png)&nbsp;&nbsp;**<font size="4">Nikolay Semenov (tribunal)</font>** <br>
-Packaging
-
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan Gronewold (groni)</font>** <br>
 Packaging, pisilinuxworld forum admin, social media, promotion
-
-![](http://mate-desktop.org/assets/img/flags/32/India.png)&nbsp;&nbsp;**<font size="4">Ganesh Iyer (pisiganesh)</font>** <br>
-Packaging
-
-## Translators
-The dedicated team of translators can be found [here](https://www.transifex.com/projects/p/PiSiLinux/)
