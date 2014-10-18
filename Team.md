@@ -41,7 +41,7 @@ Packaging
 Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan Gronewold (groni)</font>** <br>
-Packaging, pisilinuxworld forum admin, social media, promotion
+Packaging, social media, promotion
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Vedat Demir (vedat)</font>** <br>
 Packaging
