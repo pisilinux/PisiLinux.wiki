@@ -1,1 +1,2 @@
-Download the latest version of Pisi Linux over [here](http://packages.pisilinux.org/iso/rcv1/). 
+Download the latest version of Pisi Linux over [here](http://sourceforge.net/projects/pisilinux/files/1.0/). 
+Download the latest version of Pisi Linux over [here](ftp://ftp5.gwdg.de/pub/linux/pisilinux/)
