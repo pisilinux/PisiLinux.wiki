@@ -8,7 +8,7 @@ Pisi Linux evolved not as an offshoot but as a distribution in its own right, an
 ## Users
 * [Download](https://github.com/pisilinux/PisiLinux/wiki/Download)
 * [Pisi Linux installation guide] (https://github.com/pisilinux/PisiLinux/wiki/installationguide)
-* [Overview Pisi commands] (https://github.com/pisilinux/PisiLinux/wiki/pisicommands)
+* [Pisi-Linux-Commandline-usage] (https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Commandline-usage/Pisi-Linux-Commandline-usage)
 
 ## Developers
 * [Howto join the team] (https://github.com/pisilinux/PisiLinux/wiki/Jointheteam)
