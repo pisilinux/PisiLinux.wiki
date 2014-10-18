@@ -45,3 +45,12 @@ Packaging, social media, promotion
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Vedat Demir (vedat)</font>** <br>
 Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ekin Dursun (onlined)</font>** <br>
+Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Alihan Öztürk (alihanozturk)</font>** <br>
+Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Varol Maksutoğlu (waroi)</font>** <br>
+Packaging
