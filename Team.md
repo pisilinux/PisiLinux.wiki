@@ -7,6 +7,9 @@ Pisi Linux was founded by the following people:
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Serdar Soytetir (obsoleteman)</font>** <br>
 Team captain, project management, development, packaging
 
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Erdinç Gultekin (erdinç)</font>** <br>
+project management, development, packaging
+
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Osman Erkan (namso-01)</font>** <br>
 Development, packaging
 
