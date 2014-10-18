@@ -41,7 +41,7 @@ Packaging
 Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan Gronewold (groni)</font>** <br>
-Packaging, social media, promotion
+Documentation, Artwork, Packaging, Social Media, Promotion
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Vedat Demir (vedat)</font>** <br>
 Packaging
