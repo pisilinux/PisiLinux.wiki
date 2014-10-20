@@ -60,3 +60,5 @@ Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Süleyman Arıkan (slarikan)</font>** <br>
 Testing
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ergün Salman (poyraz76)</font>** <br>
+Packaging
