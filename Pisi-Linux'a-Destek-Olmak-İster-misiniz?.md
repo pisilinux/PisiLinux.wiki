@@ -1,4 +1,4 @@
-Boş vakitlerinde Pisi Linux için zaman ayıracak insanlara ihtiyacımız var. Sizlerle çalışmaktan ve yardım etmekten memnuniyet duyarız. Peki Pisi Linux için ne yapabiliriz?
+Boş vakitlerinde Pisi Linux için zaman ayıracak insanlara ihtiyacımız var. Sizlerle çalışmaktan ve sizlere yardım etmekten memnuniyet duyarız. Peki Pisi Linux için ne yapabilirsiniz?
 
 - Pisi Linux projesini seviryorsanız ve vaktiniz varsa Pisi Linux'a katkı verebilirsiniz.
 - Takım çalışmasından hoşlanıyorsanız Pisi Linux altında *.pisi paketleri yapabilir ve bunları diğerleriyle paylaşabilirsiniz.
