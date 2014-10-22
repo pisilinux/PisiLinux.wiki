@@ -1,4 +1,4 @@
-* Install openshh: ``sudo pisi it openssh``
+* Install openssh: ``sudo pisi it openssh``
 
 * Install git: ``sudo pisi it git``
 
