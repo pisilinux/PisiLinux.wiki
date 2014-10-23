@@ -4,7 +4,7 @@
 
 * Install the baselayout (contains the basics of the filesystem)
 
-  `pisi it --ignore-comar baselyout.pisi -D /destination`
+  `pisi it --ignore-comar baselayout.pisi -D /destination`
 
 * Install all the pisis you need (replace abcd.pisi with yours)
 
