@@ -221,15 +221,19 @@ The Pisi Linux Website team aims to improve Pisi Linux image and to create the b
 ### Meetings
 
 ## PR/Marketing
+
 ### Contact Information
 * IRC or Slack: #
+
 ### Composition
 1. Stefan Gronewold (Team Leader)
 1. Berkay Yurdakul
 1. Erkan Işık
 1. Varol Maksutoğlu 
+
 ### Purpose
 The PR/Marketing Team ensures that people in pisi Linux can consistently explain to everyone what Pisi Linux is, why the project can help them, and how they can help the project.
+
 ### Responsibilities
 * Act as official point-of-contact with outside agencies (DW etc)
 * Use G+, Twitter and Facebook as primary sources for news and communication about Pisi Linux
