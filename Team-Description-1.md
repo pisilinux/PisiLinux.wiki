@@ -245,11 +245,11 @@ The PR/Marketing Team ensures that people in pisi Linux can consistently explain
 
 ### Composition
 
-1. Stefan Gronewold
+1. Necmettin Begiter (Team Leader)
 1. Ali Cengiz Kurt
 1. Ayhan Yalçınsoy
 1. Berkay Yurdakul
-1. Necmettin Begiter
+1. Stefan Gronewold
 1. Sezai Yeniay
 
 ### Purpose
@@ -272,12 +272,12 @@ The goal of the Pisi Linux Documentation team is to improve the overall experien
 * IRC or Slack: #
 ### Composition
 
-1. Stefan Gronewold
+1. Necmettin Begiter (Team Leader)
 1. Ali Cengiz Kurt
 1. Ayhan Yalçınsoy
 1. Erkan Işık
 1. İlker Manap
-1. Necmettin Begiter
+1. Stefan Gronewold
 1. Sencer Hamarat
 
 ### Purpose
