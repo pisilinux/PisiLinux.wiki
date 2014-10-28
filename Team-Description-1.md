@@ -46,7 +46,7 @@ See our procedures for details on ‘how we do things’ (Marcin to write this?)
 ## Project Coordinator
 
 ### Contact Information
-* voluntere contributer
+* volunteer contributer
 
 IRC or Slack: #pisi-devel or #board
 
@@ -115,7 +115,7 @@ See our ticket queue for the things we are working on.
 1. Kamil Atlı
 1. Sencer Hamarat
 1. Sezai Yeniay
-1. Stefan GroneWold
+1. Stefan Gronewold
 1. Vedat Demir
 1. Ertuğrul Erata
 1. Aydın Demirel
@@ -175,7 +175,7 @@ As a side note, every package maintainer is responsible for checking whether his
 1. Mehmet SÜTCÜ (Team Leader)
 1. Berkay Yurdakul
 1. Erkan Işık
-1. Stefan GroneWold
+1. Stefan Gronewold
 1. Onur Aslan
 1. Osman Erkan
 1. Paula (sapphireGD)
