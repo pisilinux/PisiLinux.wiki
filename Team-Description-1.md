@@ -140,7 +140,9 @@ The Extra-Packages team is responsible for the pisi-extra github repo. Extra Pac
 ## QA/Testing
 ### Contact Information
 * IRC or Slack: #qa-testing
+
 ## Composition
+
 1. Stefan Gronewold (Team Leader)
 1. Ali Cengiz Kurt
 1. Ayhan Yalçınsoy
@@ -196,6 +198,7 @@ The Design Team is the design group of the Pisi Linux project. Our interests are
 ### Contact Information
 * IRC or Slack: #
 ### Composition
+
 1. Sezai Yeniay (Team Leader)
 1. Ali Cengiz Kurt
 1. Erkan Işık
@@ -205,6 +208,7 @@ The Design Team is the design group of the Pisi Linux project. Our interests are
 
 ### Purpose
 The Pisi Linux Website team aims to improve Pisi Linux image and to create the best possible online interface for users and contributors.
+
 ### Responsibilities
 * Maintain the Pisi Linux and Pisi Linux World forum websites and forums
 * Work in conjunction with Design/UX and QA teams for new features or changes to the existing parts. New features shall not be implemented without proper testing and confirmation from UX team.
@@ -238,16 +242,21 @@ The PR/Marketing Team ensures that people in pisi Linux can consistently explain
 ## Documentation
 ### Contact Information
 * IRC or Slack: #
+
 ### Composition
+
 1. Stefan Gronewold
 1. Ali Cengiz Kurt
 1. Ayhan Yalçınsoy
 1. Berkay Yurdakul
 1. Necmettin Begiter
 1. Sezai Yeniay
+
 ### Purpose
 The goal of the Pisi Linux Documentation team is to improve the overall experience of Pisi Linux users and contributors by providing clear and up to date documentation.
+
 ### Responsibilities
+
 * Use wiki as primary information source available to everyone
 * Make sure all the development related info is available on the wiki
 * Use open file formats for documents (.html, .odf, .pdf, .md)
@@ -262,6 +271,7 @@ The goal of the Pisi Linux Documentation team is to improve the overall experien
 ### Contact Information
 * IRC or Slack: #
 ### Composition
+
 1. Stefan Gronewold
 1. Ali Cengiz Kurt
 1. Ayhan Yalçınsoy
@@ -269,8 +279,10 @@ The goal of the Pisi Linux Documentation team is to improve the overall experien
 1. İlker Manap
 1. Necmettin Begiter
 1. Sencer Hamarat
+
 ### Purpose
 The goal of the Pisi Linux Localization team is to ensure that all aspects of Pisi Linux (the Software, Documentation, Websites and culture) are equally accessible to local communities (countries, languages).
+
 ### Responsibilities
 * Use transifex as primary tool for translations.
 * Provide translations via PO files
