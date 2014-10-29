@@ -16,7 +16,7 @@ Additionally, some teams may not yet have a team leader – or some teams may ne
 Contact Information
 * IRC or Slack: #pisi-devel or #board
 * Mailing List: do we need one?
-* Issue tracker: https://github.com/pisilinux/pisilinux-core/issues
+* Issue tracker: https://github.com/pisilinux/PisiLinux/issues
 
 ## Composition
 1. Serdar Soytetir (obsoleteman) – Team Leader
@@ -46,7 +46,7 @@ See our procedures for details on ‘how we do things’ (Marcin to write this?)
 ## Project Coordinator
 
 ### Contact Information
-* volunteer contributer
+* at the moment groni contributor
 
 IRC or Slack: #pisi-devel or #board
 
@@ -71,9 +71,9 @@ The Project Coordinator will focus particularly on project overview and facilita
 * Issue tracker: https://github.com/pisilinux/pisilinux-core/issues
 
 ### Composition
-* Serdar Soytetir – obsoleteman (Team Leader)
-* Marcin Bojara - marcin
-* Yusuf Aydemir - yusuf
+* Serdar Soytetir – (obsoleteman) (Team Leader)
+* Marcin Bojara - (marcin)
+* Yusuf Aydemir - (yusuf)
 
 ### Purpose
 
@@ -109,21 +109,21 @@ See our ticket queue for the things we are working on.
 
 ### Composition
 1. Osman Erkan (Team Leader)
-1. Ayhan Yalçınsoy
+1. Ayhan Yalçınsoy (ayhanyalcinsoy )
 1. Erkan Işık
-1. İlker Manap
-1. Kamil Atlı
+1. İlker Manap (ilkermanap)
+1. Kamil Atlı (suvari)
 1. Sencer Hamarat
-1. Sezai Yeniay
-1. Stefan Gronewold
-1. Vedat Demir
-1. Ertuğrul Erata
-1. Aydın Demirel
-1. Burak Fazıl Ertürk
-1. Ekin Dursun
-1. Alihan Öztürk
-1. Varol Maksutoğlu
-1. Ergün Salman
+1. Sezai Yeniay (sezaiyeniay)
+1. Stefan Gronewold (groni)
+1. Vedat Demir (vedat)
+1. Ertuğrul Erata (ertugrul)
+1. Aydın Demirel (taurus)
+1. Burak Fazıl Ertürk (BlackSEA-)
+1. Ekin Dursun (onlined)
+1. Alihan Öztürk (alihanozturk)
+1. Varol Maksutoğlu (waroi)
+1. Ergün Salman (poyraz76)
 
 ## Purpose
 The Extra-Packages team is responsible for the pisi-extra github repo. Extra Packages team is a sub team of the core team. Extra team head reports to the core team head. 
@@ -143,17 +143,17 @@ The Extra-Packages team is responsible for the pisi-extra github repo. Extra Pac
 
 ## Composition
 
-1. Stefan Gronewold (Team Leader)
+1. Stefan Gronewold (groni) (Team Leader)
 1. Ali Cengiz Kurt
-1. Ayhan Yalçınsoy
+1. Ayhan Yalçınsoy (ayhanyalcinsoy)
 1. Berkay Yurdakul
-1. İlker Manap
-1. Kamil Atlı
-1. Osman Erkan
+1. İlker Manap (ilkermanap)
+1. Kamil Atlı (suvari)
+1. Osman Erkan (namso-01)
 1. Sencer Hamarat
-1. sezai yeniay
-1. Süleyman Arıkan
-1. Vedat Demir
+1. sezai yeniay (sezaiyeniay)
+1. Süleyman Arıkan (slarikan)
+1. Vedat Demir (vedat)
 
 ### Purpose
 The Quality Assurance Team ensures all of the software that makes up Pisi Linux receives adequate testing, is fit-for-purpose, and contains no major bugs. It's our goal to continually improve the quality of Pisi Linux releases and updates.
@@ -175,11 +175,11 @@ As a side note, every package maintainer is responsible for checking whether his
 1. Mehmet SÜTCÜ (Team Leader)
 1. Berkay Yurdakul
 1. Erkan Işık
-1. Stefan Gronewold
+1. Stefan Gronewold (groni)
 1. Onur Aslan
-1. Osman Erkan
+1. Osman Erkan (namso-01)
 1. Paula (sapphireGD)
-1. Sezai Yeniay
+1. Sezai Yeniay (sezaiyeniay)
 
 ## Purpose
 The Design Team is the design group of the Pisi Linux project. Our interests are not only in creating graphics for use by the Pisi Linux community, but also in advocating the use of the creative tools that are a part of Pisi Linux.
@@ -203,8 +203,8 @@ The Design Team is the design group of the Pisi Linux project. Our interests are
 1. Ali Cengiz Kurt
 1. Erkan Işık
 1. Mehmet SÜTCÜ
-1. Stefan Gronewold
-1. Varol Maksutoğlu
+1. Stefan Gronewold (groni)
+1. Varol Maksutoğlu (waroi)
 
 ### Purpose
 The Pisi Linux Website team aims to improve Pisi Linux image and to create the best possible online interface for users and contributors.
@@ -226,10 +226,10 @@ The Pisi Linux Website team aims to improve Pisi Linux image and to create the b
 * IRC or Slack: #
 
 ### Composition
-1. Stefan Gronewold (Team Leader)
+1. Stefan Gronewold (groni) (Team Leader)
 1. Berkay Yurdakul
 1. Erkan Işık
-1. Varol Maksutoğlu 
+1. Varol Maksutoğlu (waroi)
 
 ### Purpose
 The PR/Marketing Team ensures that people in pisi Linux can consistently explain to everyone what Pisi Linux is, why the project can help them, and how they can help the project.
@@ -251,10 +251,10 @@ The PR/Marketing Team ensures that people in pisi Linux can consistently explain
 
 1. Necmettin Begiter (Team Leader)
 1. Ali Cengiz Kurt
-1. Ayhan Yalçınsoy
+1. Ayhan Yalçınsoy (ayhanyalcinsoy)
 1. Berkay Yurdakul
-1. Stefan Gronewold
-1. Sezai Yeniay
+1. Stefan Gronewold (groni)
+1. Sezai Yeniay (sezaiyeniay)
 
 ### Purpose
 The goal of the Pisi Linux Documentation team is to improve the overall experience of Pisi Linux users and contributors by providing clear and up to date documentation.
@@ -278,17 +278,17 @@ The goal of the Pisi Linux Documentation team is to improve the overall experien
 
 1. Necmettin Begiter (Team Leader)
 1. Ali Cengiz Kurt
-1. Ayhan Yalçınsoy
+1. Ayhan Yalçınsoy (ayhanyalcinsoy)
 1. Erkan Işık
-1. İlker Manap
-1. Stefan Gronewold
+1. İlker Manap (ilkermanap)
+1. Stefan Gronewold (groni)
 1. Sencer Hamarat
 
 ### Purpose
 The goal of the Pisi Linux Localization team is to ensure that all aspects of Pisi Linux (the Software, Documentation, Websites and culture) are equally accessible to local communities (countries, languages).
 
 ### Responsibilities
-* Use transifex as primary tool for translations.
+* Use transifex as primary tool for translations https://www.transifex.com/projects/p/PiSiLinux/.
 * Provide translations via PO files
 * Keep focus on the quality of the translations.
 
