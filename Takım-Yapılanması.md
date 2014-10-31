@@ -24,38 +24,38 @@ Contact Information
 2. Marcin Bojara (marcin)
 3. Yusuf Aydemir (yusuf)
 
-## Purpose
+## Amaç
 
 To decide all technical policy relating to the technical direction that Pisi Linux takes.
-## Responsibilities
+## Sorumlulukları
 * Packaging policy and guidelines
 * Technical decisions regarding installation system and process, toolchain, kernel, X server
 * Develop ideas to further refine or extend PiSi, YALI, COMAR, MUDUR, KAPTAN, USER MANAGER and PANDA functionality
 * Creation or incorporation of additional tools
 
-## How we work
+## Nasıl çalışılır?
 See our procedures for details on ‘how we do things’ (Marcin to write this?). Most discussions regarding the Technical Board will happen in #pisi-devel or #board (IRC or Slack?). For requests please consult the contact above.
 
-## Meetings
+## Toplantılar
 * The Technical Board holds regular meetings every ? at ? in #meetingroom on (IRC or Slack)
 * Meetings agenda (URL)
 
-### Current activities
+### Mevcut etkinlikler
 * See our ticket queue for the things we are working on.
 * See releases for information about Pisi Linux releases.
 
-## Project Coordinator
+## Proje Koordinatörü
 
 ### Contact Information
 * at the moment groni contributor
 
 IRC or Slack: #pisi-devel or #board
 
-### Purpose
+### Amaç
 
 The Project Coordinator will focus particularly on project overview and facilitation
 
-### Responsibilities
+### Sorumluluklar
 
 * Maintain an overview on all aspects of the Project
 * Maintain a project management calendar
@@ -66,7 +66,7 @@ The Project Coordinator will focus particularly on project overview and facilita
 * Work with Core to establish schedules for releases including freeze dates, final release, slips, etc. Ensure all other relevant interaction takes place between teams regarding these schedules and their requirements (eg: PR, docs, branding/artwork, websites/forums etc, etc.)
 
 # DEVELOPMENT GROUP
-# Core
+# Çekirdek
 ### Contact Information
 * IRC or Slack: #pisi-devel or #board
 * Issue tracker: https://github.com/pisilinux/pisilinux-core/issues
@@ -76,7 +76,7 @@ The Project Coordinator will focus particularly on project overview and facilita
 * Marcin Bojara - (marcin)
 * Yusuf Aydemir - (yusuf)
 
-### Purpose
+### Amaç
 
 The Core Team maintains the base repository. installation system and process, toolchain, kernel, X server, library versions and dependencies, and implements Technical Board directives.
 
