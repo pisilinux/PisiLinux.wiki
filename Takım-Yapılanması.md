@@ -19,7 +19,7 @@ Contact Information
 * Mailing List: do we need one?
 * Issue tracker: https://github.com/pisilinux/PisiLinux/issues
 
-## Composition
+## Takım
 1. Serdar Soytetir (obsoleteman) – Team Leader
 2. Marcin Bojara (marcin)
 3. Yusuf Aydemir (yusuf)
@@ -71,7 +71,7 @@ The Project Coordinator will focus particularly on project overview and facilita
 * IRC or Slack: #pisi-devel or #board
 * Issue tracker: https://github.com/pisilinux/pisilinux-core/issues
 
-### Composition
+### Takım
 * Serdar Soytetir – (obsoleteman) (Team Leader)
 * Marcin Bojara - (marcin)
 * Yusuf Aydemir - (yusuf)
@@ -103,12 +103,12 @@ Meetings agenda (URL)
 ### Mevcut etkinlikler
 See our ticket queue for the things we are working on.
 
-# Extra
+# Paketçi Takımı
 ### Contact Information
 * IRC or Slack: #pisi-packaging
 * Issue tracker: https://github.com/pisilinux/pisilinux-extra/issues
 
-### Composition
+### Takım
 1. Osman Erkan (Team Leader)
 1. Ayhan Yalçınsoy (ayhanyalcinsoy )
 1. Erkan Işık
@@ -142,7 +142,7 @@ The Extra-Packages team is responsible for the pisi-extra github repo. Extra Pac
 ### Contact Information
 * IRC or Slack: #qa-testing
 
-## Composition
+## Takım
 
 1. Stefan Gronewold (groni) (Team Leader)
 1. Ali Cengiz Kurt
@@ -172,7 +172,7 @@ As a side note, every package maintainer is responsible for checking whether his
 ## Tasarım Ekibi/UX
 ### Contact Information
 * IRC or Slack: #
-## Composition
+## Takım
 1. Mehmet SÜTCÜ (Team Leader)
 1. Berkay Yurdakul
 1. Erkan Işık
@@ -198,7 +198,7 @@ The Design Team is the design group of the Pisi Linux project. Our interests are
 ## Web siteleri
 ### Contact Information
 * IRC or Slack: #
-### Composition
+### Takım
 
 1. Sezai Yeniay (Team Leader)
 1. Ali Cengiz Kurt
@@ -226,7 +226,7 @@ The Pisi Linux Website team aims to improve Pisi Linux image and to create the b
 ### Contact Information
 * IRC or Slack: #
 
-### Composition
+### Takım
 1. Stefan Gronewold (groni) (Team Leader)
 1. Berkay Yurdakul
 1. Erkan Işık
@@ -248,7 +248,7 @@ The PR/Marketing Team ensures that people in pisi Linux can consistently explain
 ### Contact Information
 * IRC or Slack: #
 
-### Composition
+### Takım
 
 1. Necmettin Begiter (Team Leader)
 1. Ali Cengiz Kurt
@@ -275,7 +275,7 @@ The goal of the Pisi Linux Documentation team is to improve the overall experien
 ## Yerelleştirme
 ### Contact Information
 * IRC or Slack: #
-### Composition
+### Takım
 
 1. Necmettin Begiter (Team Leader)
 1. Ali Cengiz Kurt
