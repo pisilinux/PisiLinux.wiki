@@ -46,9 +46,10 @@ See our procedures for details on ‘how we do things’ (Marcin to write this?)
 ## Project Coordinator
 
 ### Contact Information
-* at the moment groni contributor
+* Contact Info
 
-IRC or Slack: #pisi-devel or #board
+Stefan Gronewold (groni) IRC or Slack: #pisi-devel or #board
+
 
 ### Purpose
 
