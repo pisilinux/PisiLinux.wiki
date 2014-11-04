@@ -65,7 +65,7 @@ IRC veya Slack: #pisi-devel or #board
 * Bu süreçte ve ihtiyaçlarına göre ilgili tüm diğer takımlar arasında etkileşimli bir iletişimin varlığından emin olur.
 
 # GELİŞTİRME GRUBU
-# Çekirdek
+# Çekirdek Paketler Takımı
 ### İletişim Bilgisi
 * IRC veya Slack: #pisi-devel veya #board
 * Hata Takibi: https://github.com/pisilinux/pisilinux-core/issues
