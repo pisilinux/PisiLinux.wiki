@@ -171,8 +171,8 @@ Ayrıca, her paket bakıcısı paketinin diğer paketlerin bozup bozmadığını
 
 ## Tasarım Ekibi/UX
 ### İletişim Bilgisi
-* IRC veya Slack: #
-## Takım Üyeleri
+* IRC veya Slack: 
+### Takım Üyeleri
 1. Mehmet SÜTCÜ (prdsmehmetstc) - Takım Lideri
 1. Berkay Yurdakul (regresar)
 1. Erkan Işık (erkanisik)
@@ -199,7 +199,7 @@ Tasarım Takımı, Pisi Linux proje gruplarını tasarlar. Takımın amacı sade
 # TOPLULUK GRUBU
 ## Web siteleri
 ### İletişim Bilgisi
-* IRC veya Slack: #
+* IRC veya Slack:
 ### Takım Üyeleri
 1. Sezai Yeniay () - Takım Lideri
 1. Ali Cengiz Kurt (cengiz)
@@ -224,7 +224,7 @@ Pisi Linux Website takımının amacı Pisi Linux'un imajını iyileştirmek ve 
 
 ## Tanıtım/Pazarlama Takımı
 ### İletişim Bilgisi
-* IRC veya Slack: #
+* IRC veya Slack:
 
 ### Takım Üyeleri
 1. Stefan Gronewold (groni) - Takım Lideri
@@ -246,7 +246,7 @@ Tanıtım/Pazarlama Takımı Pisi Linux'un ne olduğunu, projenin onlara nasıl 
 
 ## Belgelendirme
 ### İletişim Bilgisi
-* IRC veya Slack: #
+* IRC veya Slack:
 ### Takım Üyeleri
 1. Necmettin Begiter (necmettin) -  Takım Lideri
 1. Ali Cengiz Kurt (cengiz)
@@ -271,7 +271,7 @@ Pisi Linux Belgelendirme takımının amacı açık ve güncel belgelendirme sun
 
 ## Yerelleştirme
 ### İletişim Bilgisi
-* IRC veya Slack: #
+* IRC veya Slack:
 ### Takım Üyeleri
 1. Necmettin Begiter (necmettin) - Takım Lideri
 1. Ali Cengiz Kurt (cengiz)
