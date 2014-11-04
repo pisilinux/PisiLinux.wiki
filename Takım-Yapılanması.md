@@ -141,7 +141,7 @@ Extra-Paketler takımı pisi-extra github deposundan sorumludur. Bu  takımın �
 
 ## Kalite Güvence/Test Takımı
 ### İletişim Bilgisi
-* IRC veya Slack: #pisi-testing
+* IRC veya Slack: #pisi-testing ve #pisi-bugs
 
 ## Takım Üyeleri
 1. Stefan Gronewold (groni) - Takım Lideri
