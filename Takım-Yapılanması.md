@@ -104,7 +104,7 @@ Toplantı Gündemi (URL)
 
 # Extra-Paketler Takımı
 ### İletişim Bilgisi
-* IRC veya Slack: #pisi-packaging
+* IRC veya Slack: #pisi-devel veya #pisi_devel
 * Hata Takibi: https://github.com/pisilinux/pisilinux-extra/issues
 
 ### Takım Üyeleri
@@ -141,7 +141,7 @@ Extra-Paketler takımı pisi-extra github deposundan sorumludur. Bu  takımın �
 
 ## Kalite Güvence/Test Takımı
 ### İletişim Bilgisi
-* IRC veya Slack: #qa-testing
+* IRC veya Slack: #pisi-testing
 
 ## Takım Üyeleri
 1. Stefan Gronewold (groni) - Takım Lideri
@@ -173,7 +173,7 @@ Ayrıca, her paket bakıcısı paketinin diğer paketlerin bozup bozmadığını
 
 ## Tasarım Ekibi/UX
 ### İletişim Bilgisi
-* IRC veya Slack:
+* IRC veya Slack: #
  
 ### Takım Üyeleri
 1. Mehmet SÜTCÜ (prdsmehmetstc) - Takım Lideri
@@ -203,7 +203,7 @@ Tasarım Takımı, Pisi Linux proje gruplarını tasarlar. Takımın amacı sade
 # TOPLULUK GRUBU
 ## Web Siteleri Takımı
 ### İletişim Bilgisi
-* IRC veya Slack:
+* IRC veya Slack: #
 
 ### Takım Üyeleri
 1. Sezai Yeniay (sezaiyeniay) - Takım Lideri
@@ -229,7 +229,7 @@ Pisi Linux Website takımının amacı Pisi Linux'un imajını iyileştirmek ve 
 
 ## Tanıtım/Pazarlama Takımı
 ### İletişim Bilgisi
-* IRC veya Slack:
+* IRC veya Slack: #
 
 ### Takım Üyeleri
 1. Stefan Gronewold (groni) - Takım Lideri
@@ -251,7 +251,7 @@ Tanıtım/Pazarlama Takımı Pisi Linux'un ne olduğunu, projenin onlara nasıl 
 
 ## Belgelendirme Takımı
 ### İletişim Bilgisi
-* IRC veya Slack:
+* IRC veya Slack: #pisi-documentation
 
 ### Takım Üyeleri
 1. Necmettin Begiter (necmettin) -  Takım Lideri
@@ -278,7 +278,7 @@ Pisi Linux Belgelendirme takımının amacı açık ve güncel belgelendirme sun
 
 ## Yerelleştirme Takımı
 ### İletişim Bilgisi
-* IRC veya Slack:
+* IRC veya Slack: #pisi-localization 
 
 ### Takım Üyeleri
 1. Necmettin Begiter (necmettin) - Takım Lideri
