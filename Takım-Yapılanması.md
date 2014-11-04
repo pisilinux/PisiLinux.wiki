@@ -113,7 +113,7 @@ Toplantı Gündemi (URL)
 1. Erkan Işık (erkanisik)
 1. İlker Manap (ilkermanap)
 1. Kamil Atlı (suvari)
-1. Sencer Hamarat ()
+1. Sencer Hamarat (sencerh)
 1. Sezai Yeniay (sezaiyeniay)
 1. Stefan Gronewold (groni)
 1. Vedat Demir (vedat)
@@ -133,8 +133,8 @@ Extra-Paketler takımı pisi-extra github deposundan sorumludur. Bu  takımın �
 * Varolan paketleri güncellemek
 * Ara vermeden paketlerin bakımını yapmayı garanti etmek
 * Hata takibi için GitHub'ı etkin bir şekilde kullanmak ve potansiyel katkıcıların projenin/sorunun en son durumunu anlayabileceğinden emin olmak.
-* Her paketin bir sabinin olması
-* Sürüm yükseltme ve güncellemeler paketin sorumlusu tarafından yapılması ve kendisinden izin alınması
+* Her paketin bir sahibi vardır
+* Sürüm yükseltme ve güncellemeler paketin sorumlusu tarafından yapılır ya da kendisinden izin alındıktan sonra yapılır
 
 ### Toplantılar
 
@@ -150,7 +150,7 @@ Extra-Paketler takımı pisi-extra github deposundan sorumludur. Bu  takımın �
 1. İlker Manap (ilkermanap)
 1. Kamil Atlı (suvari)
 1. Osman Erkan (namso-01)
-1. Sencer Hamarat ()
+1. Sencer Hamarat (sencerh)
 1. sezai yeniay (sezaiyeniay)
 1. Süleyman Arıkan (slarikan)
 1. Vedat Demir (vedat)
@@ -198,12 +198,12 @@ Tasarım Takımı, Pisi Linux proje gruplarını tasarlar. Takımın amacı sade
 ### Toplantılar
 
 # TOPLULUK GRUBU
-## Web siteleri
+## Web Siteleri Takımı
 ### İletişim Bilgisi
 * IRC veya Slack:
 
 ### Takım Üyeleri
-1. Sezai Yeniay () - Takım Lideri
+1. Sezai Yeniay (sezaiyeniay) - Takım Lideri
 1. Ali Cengiz Kurt (cengiz)
 1. Erkan Işık (erkanisik)
 1. Mehmet SÜTCÜ (prdsmehmetstc)
@@ -227,8 +227,8 @@ Pisi Linux Website takımının amacı Pisi Linux'un imajını iyileştirmek ve 
 ## Tanıtım/Pazarlama Takımı
 ### İletişim Bilgisi
 * IRC veya Slack:
-### Takım Üyeleri
 
+### Takım Üyeleri
 1. Stefan Gronewold (groni) - Takım Lideri
 1. Berkay Yurdakul (regresar)
 1. Erkan Işık (erkanisik)
@@ -246,7 +246,7 @@ Tanıtım/Pazarlama Takımı Pisi Linux'un ne olduğunu, projenin onlara nasıl 
 
 ### Toplantılar
 
-## Belgelendirme
+## Belgelendirme Takımı
 ### İletişim Bilgisi
 * IRC veya Slack:
 
@@ -272,7 +272,7 @@ Pisi Linux Belgelendirme takımının amacı açık ve güncel belgelendirme sun
 
 ### Toplantılar
 
-## Yerelleştirme
+## Yerelleştirme Takımı
 ### İletişim Bilgisi
 * IRC veya Slack:
 
@@ -283,7 +283,7 @@ Pisi Linux Belgelendirme takımının amacı açık ve güncel belgelendirme sun
 1. Erkan Işık (erkanisik)
 1. İlker Manap (ilkermanap)
 1. Stefan Gronewold (groni)
-1. Sencer Hamarat ()
+1. Sencer Hamarat (sencerh)
 
 ### Amaç
 Pisi Linux Yerelleştirme takımının amacı yerel toplulukların (ülkeler, diller) aynı derecede Pisi Linux'un tüm yönlerine (Yazılım, Belgelendirme, Websiteleri ve kültür) erişebildiklerinden emin olmaktır.
