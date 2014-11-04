@@ -134,7 +134,8 @@ Extra-Paketler takımı pisi-extra github deposundan sorumludur. Bu  takımın �
 * Ara vermeden paketlerin bakımını yapmayı garanti etmek
 * Hata takibi için GitHub'ı etkin bir şekilde kullanmak ve potansiyel katkıcıların projenin/sorunun en son durumunu anlayabileceğinden emin olmak.
 * Her paketin bir sabinin olması
-*Sürüm yükseltme ve güncellemeler paketin sorumlusu tarafından yapılması ve kendisinden izin alınması
+* Sürüm yükseltme ve güncellemeler paketin sorumlusu tarafından yapılması ve kendisinden izin alınması
+
 ### Toplantılar
 
 ## Kalite Güvence/Test Takımı
