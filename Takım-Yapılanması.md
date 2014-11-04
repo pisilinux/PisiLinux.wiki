@@ -124,6 +124,7 @@ Toplantı Gündemi (URL)
 1. Alihan Öztürk (alihanozturk)
 1. Varol Maksutoğlu (waroi)
 1. Ergün Salman (poyraz76)
+1. İsa Mert Gürbüz (isamert)
 
 ## Amaç
 Extra-Paketler takımı pisi-extra github deposundan sorumludur. Bu  takımın Çekirdek takımın bir alt takımıdır. Extra-Paketler takım lideri Çekirdek takım liderine rapor verir.
@@ -284,6 +285,7 @@ Pisi Linux Belgelendirme takımının amacı açık ve güncel belgelendirme sun
 1. İlker Manap (ilkermanap)
 1. Stefan Gronewold (groni)
 1. Sencer Hamarat (sencerh)
+1. İsa Mert Gürbüz (isamert)
 
 ### Amaç
 Pisi Linux Yerelleştirme takımının amacı yerel toplulukların (ülkeler, diller) aynı derecede Pisi Linux'un tüm yönlerine (Yazılım, Belgelendirme, Websiteleri ve kültür) erişebildiklerinden emin olmaktır.
