@@ -155,6 +155,7 @@ Extra-Paketler takımı pisi-extra github deposundan sorumludur. Bu  takımın �
 1. sezai yeniay (sezaiyeniay)
 1. Süleyman Arıkan (slarikan)
 1. Vedat Demir (vedat)
+1. Varol Maksutoğlu (waroi)
 
 ### Amaç
 Kalite Güvence Takımı Pisi Linux'taki tüm yazılımların test edildiğinden, amacına uygun olduğundan ve büyük hatalar içermediğinden emir olur. Takımın hedefi Pisi Linux dağıtımlarının ve güncellemelerini sürekli olarka iyileştirmektir.
@@ -183,6 +184,7 @@ Ayrıca, her paket bakıcısı paketinin diğer paketlerin bozup bozmadığını
 1. Osman Erkan (namso-01)
 1. Paula (sapphireGD)
 1. Sezai Yeniay (sezaiyeniay)
+1. Varol Maksutoğlu (waroi)
 
 ## Amaç
 Tasarım Takımı, Pisi Linux proje gruplarını tasarlar. Takımın amacı sadece Pisi Linux topluluğunun kullanacağı grafikler oluşturmak değil aynı zamanda Pisi Linux'un bir parçası olan üretim araçlarının da kullanılmasını savunmaktır.
@@ -258,6 +260,7 @@ Tanıtım/Pazarlama Takımı Pisi Linux'un ne olduğunu, projenin onlara nasıl 
 1. Berkay Yurdakul (regresar)
 1. Stefan Gronewold (groni) 
 1. Sezai Yeniay (sezaiyeniay)
+1. Varol Maksutoğlu (waroi)
 
 ### Amaç
 Pisi Linux Belgelendirme takımının amacı açık ve güncel belgelendirme sunarak Pisi Linux kullanıcı ve katkıcılarının deneyimlerini iyileştirmektir.
@@ -286,6 +289,7 @@ Pisi Linux Belgelendirme takımının amacı açık ve güncel belgelendirme sun
 1. Stefan Gronewold (groni)
 1. Sencer Hamarat (sencerh)
 1. İsa Mert Gürbüz (isamert)
+1. Varol Maksutoğlu (waroi)
 
 ### Amaç
 Pisi Linux Yerelleştirme takımının amacı yerel toplulukların (ülkeler, diller) aynı derecede Pisi Linux'un tüm yönlerine (Yazılım, Belgelendirme, Websiteleri ve kültür) erişebildiklerinden emin olmaktır.
