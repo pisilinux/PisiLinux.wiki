@@ -1,4 +1,4 @@
-# Pisi Linux Minimal ISO installation in the Virtualbox<br />
+# Installation a desktop on the Pisi Linux Minimal ISO installation in the Virtualbox<br />
 <br />
 At the first you must download the [Pisi Linux minimal ISO](http://sourceforge.net/projects/pisilinux/files/1.0/minimal/).
 When the download is done, you can install the Minimal ISO in the Virtualbox.
