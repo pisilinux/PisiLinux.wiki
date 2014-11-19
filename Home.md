@@ -19,9 +19,10 @@ Pisi Linux evolved not as an offshoot but as a distribution in its own right, an
 
 
 ## Turkish
+[TAKIM PROTOKOLÜ](https://github.com/pisilinux/PisiLinux/wiki/Tak%C4%B1m-Yap%C4%B1lanmas%C4%B1)
 [Paket depoları (Geliştiriciler için)](https://github.com/pisilinux/PisiLinux/wiki/Paket-depolar%C4%B1)
-
 [git basit rehber](https://github.com/pisilinux/PisiLinux/wiki/git---basit-rehber)
+[Pisi Linux Tasarım Kuralları](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Tasar%C4%B1m-Kurallar%C4%B1)
 
 pisilinux'u chroot olarak kullanmak için kurulumdan sonra http://www.sudrap.org/paste/text/213275/ burdakileri yapın.
 
