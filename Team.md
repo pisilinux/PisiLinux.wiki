@@ -70,5 +70,5 @@ Packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Harun GÜLTEKİN (hrngultekin)</font>** <br>
 Packaging
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Mehmet SÜTCÜ (prdsmhemetstc)</font>** <br>
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Mehmet SÜTCÜ (prdsmehmetstc)</font>** <br>
 Artwork
