@@ -63,3 +63,9 @@ Testing
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ergün Salman (poyraz76)</font>** <br>
 Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Sweden.png)&nbsp;&nbsp;**<font size="4">İlker MANAP (ilkermanap)</font>** <br>
+Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Harun GÜLTEKİN (hrngultekin)</font>** <br>
+Packaging
