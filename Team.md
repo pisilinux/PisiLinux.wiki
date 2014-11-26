@@ -4,10 +4,10 @@ Pisi Linux is brought to you by an a international groups of developers, transla
 ## Founders
 Pisi Linux was founded by the following people:
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">[Serdar Soytetir](https://github.com/obsoleteman) (obsoleteman)</font>** <br>
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Serdar Soytetir (obsoleteman)</font>** <br>
 Team captain, project management, development, packaging
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Erdinç Gultekin (erdinç)</font>** <br>
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4"> (erdinç)</font>** <br>
 project management, development, packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Osman Erkan (namso-01)</font>** <br>
