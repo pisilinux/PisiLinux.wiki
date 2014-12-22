@@ -17,7 +17,7 @@
 1. cmus
 1. conky
 1. dolphin-emu
-1. dvdstyler
+1. + dvdstyler
 1. enblend
 1. encfs
 1. + fatrat
