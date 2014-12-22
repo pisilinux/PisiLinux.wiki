@@ -20,7 +20,7 @@
 1. dvdstyler
 1. enblend
 1. encfs
-1. fatrat
+1. + fatrat
 1. ffdiaporama
 1. ffmpeg2theora
 1. ffmpegthumbs
@@ -35,7 +35,7 @@
 1. gmic
 1. gnuplot
 1. gource
-1. gpac
+1. + gpac
 1. grive
 1. gst-plugins-bad-next
 1. harvid
@@ -53,19 +53,19 @@
 1. kradio
 1. libchromaprint
 1. libcmis
-1. libdlna
+1. + libdlna
 1. libkolab
 1. libkolabxml
 1. libpst
 1. libquicktime
 1. libtorrent
-1. libvalhalla
+1. + libvalhalla
 1. licq
 1. lightspark
 1. lives
 1. lyx
 1. megaglest
-1. mkvtoolnix
+1. + mkvtoolnix
 1. mlt
 1. mpd
 1. mygui
@@ -86,7 +86,7 @@
 1. pokerth
 1. premake
 1. ptlib
-1. python-icu
+1. + python-icu
 1. python-tagpy
 1. pythonmagick
 1. qbittorrent
