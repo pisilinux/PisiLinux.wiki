@@ -97,7 +97,6 @@
 1. stuntrally
 1. task
 1. testdisk
-1. tolua++
 1. transcode
 1. vigra
 1. violetland
