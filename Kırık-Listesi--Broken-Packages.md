@@ -20,7 +20,7 @@
 1. + dvdstyler
 1. enblend
 1. encfs
-1. + fatrat
+1. fatrat
 1. ffdiaporama
 1. ffmpeg2theora
 1. ffmpegthumbs
@@ -85,7 +85,7 @@
 1. podofo
 1. pokerth
 1. + premake
-1. ptlib
+1. + ptlib
 1. + python-icu
 1. python-tagpy
 1. pythonmagick
