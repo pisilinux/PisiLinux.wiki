@@ -84,7 +84,7 @@
 1. plplot
 1. podofo
 1. pokerth
-1. premake
+1. + premake
 1. ptlib
 1. + python-icu
 1. python-tagpy
