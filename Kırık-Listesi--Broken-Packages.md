@@ -45,7 +45,7 @@
 1. hugin-tools
 1. idjc
 1. k3b
-1. k9copy
+1. + k9copy
 1. kalzium
 1. kfilemetadata
 1. kid3
@@ -96,7 +96,7 @@
 1. smc
 1. stuntrally
 1. task
-1. testdisk
+1. + testdisk
 1. transcode
 1. vigra
 1. violetland
