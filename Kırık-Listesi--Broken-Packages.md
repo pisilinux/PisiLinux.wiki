@@ -1,16 +1,16 @@
 1. 0ad
-1. allegro
+1. + allegro
 1. alsa-plugins
 1. apache
 1. ardour
-1. aubio
+1. + aubio
 1. audacious-plugins
-1. avogadro-libs
+1. + avogadro-libs
 1. blender
 1. boswars
 1. btanks
 1. cantata
-1. cegui-0.7
+1. + cegui-0.7
 1. celestia
 1. CGAL
 1. clementine
@@ -22,7 +22,7 @@
 1. encfs
 1. fatrat
 1. ffdiaporama
-1. ffmpeg2theora
+1. + ffmpeg2theora
 1. ffmpegthumbs
 1. fish-fillets
 1. freecad
@@ -30,7 +30,7 @@
 1. freerdp
 1. funguloids
 1. FusionSound
-1. geany-plugins
+1. + geany-plugins
 1. glob2
 1. gmic
 1. gnuplot
