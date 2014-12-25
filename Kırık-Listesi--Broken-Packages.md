@@ -20,11 +20,9 @@
 1. ffmpegthumbs
 1. fish-fillets
 1. freecad
-1. + freedroidrpg
 1. freerdp
 1. funguloids
 1. FusionSound
-1. + glob2
 1. gmic
 1. gnuplot
 1. gource
@@ -58,8 +56,6 @@
 1. mlt
 1. mpd
 1. mygui
-1. + ogre
-1. + ogre-samples
 1. opal
 1. opencolorio
 1. openimageio
@@ -67,7 +63,6 @@
 1. OpenSceneGraph
 1. openttd
 1. pingus
-1. + pion-net
 1. plasma-wallpaper-dreamdesktop
 1. player
 1. plplot
@@ -76,7 +71,6 @@
 1. python-tagpy
 1. pythonmagick
 1. qbittorrent
-1. + qmmp
 1. rrdtool
 1. simplescreenrecorder
 1. smc
