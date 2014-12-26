@@ -16,7 +16,7 @@
 1. ffmpegthumbs
 1. fish-fillets
 1. freecad
-1. freerdp ?
+1. freerdp
 1. funguloids
 1. FusionSound
 1. gmic
@@ -45,10 +45,10 @@
 1. mlt
 1. mpd
 1. mygui
-1. opal
 1. ogre
 1. ogre-samples
-1. opencolorio
+1. opal
+1. opencolorio 
 1. openimageio
 1. openscam
 1. OpenSceneGraph
@@ -72,7 +72,6 @@
 1. wesnoth
 1. widelands
 1. wireshark
-1. xbmc
 1. xjadeo
 1. xmoto
 1. xsd
