@@ -4,16 +4,13 @@
 1. cantata
 1. cegui
 1. celestia
-1. CGAL
 1. cmus
 1. conky
 1. dolphin-emu
-1. enblend
 1. encfs
 1. fatrat
 1. ffdiaporama
 1. ffmpegthumbs
-1. fish-fillets
 1. freecad
 1. freerdp
 1. funguloids
@@ -58,8 +55,6 @@
 1. plplot
 1. podofo
 1. pokerth
-1. python-tagpy
-1. pythonmagick
 1. qbittorrent
 1. simplescreenrecorder
 1. smc
