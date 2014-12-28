@@ -12,7 +12,7 @@
 1. ffmpegthumbs
 1. freecad
 1. freerdp
-1. funguloids
+1. funguloids (lua 5.2 yama problemi var)
 1. FusionSound
 1. gnuplot
 1. gource
@@ -48,17 +48,17 @@
 1. openttd
 1. pingus
 1. pion-net
-1. player
+1. player (yerelde derlendi)
 1. plplot
 1. podofo
-1. pokerth
-1. qbittorrent
+1. pokerth (yerelde derlendi)
+1. qbittorrent ()
 1. simplescreenrecorder
 1. smc
 1. stuntrally
 1. Taspi
 1. violetland
-1. weechat
+1. weechat (yerelde derlendi)
 1. wesnoth
 1. widelands
 1. xmoto
