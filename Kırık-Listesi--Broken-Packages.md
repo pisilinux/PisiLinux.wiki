@@ -48,7 +48,6 @@
 1. openttd
 1. pingus
 1. pion-net
-1. player (yerelde derlendi)
 1. plplot
 1. podofo
 1. pokerth (yerelde derlendi)
