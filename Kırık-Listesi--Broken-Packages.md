@@ -38,7 +38,6 @@
 1. lyx
 1. megaglest
 1. mlt
-1. mpd
 1. mygui
 1. ogre
 1. ogre-samples
@@ -63,7 +62,5 @@
 1. weechat
 1. wesnoth
 1. widelands
-1. wireshark
-1. xjadeo
 1. xmoto
 1. xsd
