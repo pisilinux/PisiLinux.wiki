@@ -14,7 +14,6 @@
 1. freerdp
 1. funguloids
 1. FusionSound
-1. gmic
 1. gnuplot
 1. gource
 1. grive
