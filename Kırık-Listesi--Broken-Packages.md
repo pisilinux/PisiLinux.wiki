@@ -15,7 +15,7 @@
 1. funguloids (lua 5.2 yama problemi var)
 1. FusionSound
 1. gnuplot
-1. gource
+1. gource (yerelde derlendi)
 1. grive
 1. hedgewars
 1. hugin
@@ -25,12 +25,12 @@
 1. kfilemetadata
 1. kid3
 1. kig
-1. libcmis
+1. libcmis (yerelde derlendi)
 1. libkolab
 1. libkolabxml
 1. libpst
 1. libtorrent
-1. licq
+1. licq (yerelde derlendi)
 1. lightspark
 1. lilypond
 1. lives
