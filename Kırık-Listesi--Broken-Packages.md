@@ -59,8 +59,7 @@
 1. simplescreenrecorder
 1. smc
 1. stuntrally
-1. task
-1. vigra
+1. Taspi
 1. violetland
 1. weechat
 1. wesnoth
