@@ -4,7 +4,6 @@
 1. cantata
 1. cegui
 1. celestia
-1. cmus
 1. conky
 1. dolphin-emu
 1. encfs
