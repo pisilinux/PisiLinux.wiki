@@ -26,15 +26,12 @@
 1. kig
 1. libkolab
 1. libkolabxml
-1. libpst
 1. libtorrent
-1. lightspark
 1. lilypond
 1. lives
 1. lyx
 1. megaglest
 1. mlt
-1. mygui
 1. ogre
 1. ogre-samples
 1. opal
