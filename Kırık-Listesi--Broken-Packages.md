@@ -42,7 +42,7 @@
 1. pingus
 1. pion-net
 1. plplot
-1. podofo
+1. podofo (yerelde derlendi)
 1. qbittorrent ()
 1. simplescreenrecorder
 1. smc
