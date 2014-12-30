@@ -5,7 +5,7 @@
 1. cegui
 1. celestia
 1. dolphin-emu
-1. encfs
+1. encfs ()
 1. fatrat
 1. ffdiaporama
 1. ffmpegthumbs
