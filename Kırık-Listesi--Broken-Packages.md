@@ -18,7 +18,7 @@
 1. hedgewars
 1. hugin
 1. hugin-tools
-1. idjc
+1. idjc (yerelde derlendi)
 1. k3b
 1. kfilemetadata
 1. kid3
@@ -43,7 +43,7 @@
 1. pion-net
 1. plplot
 1. podofo (yerelde derlendi)
-1. qbittorrent ()
+1. qbittorrent (boost hatası))
 1. simplescreenrecorder
 1. smc
 1. stuntrally
