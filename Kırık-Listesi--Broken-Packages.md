@@ -11,7 +11,7 @@
 1. ffmpegthumbs
 1. freecad
 1. freerdp
-1. funguloids (lua 5.2 yama problemi var)
+1. funguloids (yerelde derlendi)
 1. FusionSound
 1. gnuplot
 1. grive
