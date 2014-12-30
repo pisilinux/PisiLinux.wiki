@@ -38,7 +38,7 @@
 1. openimageio
 1. openscam
 1. OpenSceneGraph
-1. openttd
+1. openttd (yerelde derlendi)
 1. pingus
 1. pion-net
 1. plplot
