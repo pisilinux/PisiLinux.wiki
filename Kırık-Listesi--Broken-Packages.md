@@ -1,7 +1,5 @@
-1. blender
 1. boswars
 1. btanks
-1. cantata
 1. cegui
 1. celestia
 1. dolphin-emu
@@ -25,12 +23,10 @@
 1. lives
 1. lyx
 1. megaglest
-1. mlt
 1. ogre
 1. ogre-samples
 1. opal
 1. opencolorio 
-1. openimageio
 1. openscam
 1. OpenSceneGraph
 1. pingus
