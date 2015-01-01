@@ -1,5 +1,4 @@
 1. boswars
-1. btanks
 1. cegui
 1. celestia
 1. dolphin-emu
@@ -7,17 +6,14 @@
 1. ffdiaporama
 1. ffmpegthumbs
 1. freecad
-1. + freerdp
 1. FusionSound
 1. gnuplot
 1. grive
 1. hedgewars
 1. k3b
-1. + kfilemetadata
 1. kid3
 1. kig
 1. libkolab
-1. + libkolabxml
 1. libtorrent
 1. lilypond
 1. lives
@@ -41,4 +37,3 @@
 1. wesnoth
 1. widelands
 1. xmoto
-1. + xsd
