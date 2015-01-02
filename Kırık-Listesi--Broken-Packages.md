@@ -1,5 +1,4 @@
 1. boswars
-1. cegui
 1. celestia
 1. dolphin-emu
 1. fatrat
@@ -18,8 +17,6 @@
 1. lilypond
 1. lyx
 1. megaglest
-1. ogre
-1. ogre-samples
 1. opencolorio (need old boost)
 1. openscam
 1. OpenSceneGraph
