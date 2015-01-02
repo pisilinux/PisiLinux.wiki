@@ -20,7 +20,6 @@
 1. megaglest
 1. ogre
 1. ogre-samples
-1. opal
 1. opencolorio (need old boost)
 1. openscam
 1. OpenSceneGraph
