@@ -16,7 +16,6 @@
 1. libkolab
 1. libtorrent
 1. lilypond
-1. lives
 1. lyx
 1. megaglest
 1. ogre
