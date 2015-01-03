@@ -23,7 +23,6 @@
 1. qbittorrent (boost hatası)
 1. simplescreenrecorder
 1. smc
-1. stuntrally
 1. Taspi
 1. violetland
 1. wesnoth
