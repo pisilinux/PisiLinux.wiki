@@ -5,7 +5,7 @@
 1. ffmpegthumbs
 1. freecad
 1. FusionSound
-1. gnuplot
+1. + gnuplot
 1. grive
 1. hedgewars
 1. k3b
