@@ -2,7 +2,6 @@
 1. celestia
 1. dolphin-emu
 1. fatrat
-1. ffdiaporama
 1. ffmpegthumbs
 1. freecad
 1. FusionSound
@@ -13,7 +12,6 @@
 1. kid3
 1. kig
 1. libkolab
-1. libtorrent
 1. lilypond
 1. lyx
 1. megaglest
@@ -21,9 +19,8 @@
 1. openscam
 1. OpenSceneGraph
 1. pingus
-1. pion-net
 1. plplot
-1. qbittorrent (boost hatası))
+1. qbittorrent (boost hatası)
 1. simplescreenrecorder
 1. smc
 1. stuntrally
