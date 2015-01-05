@@ -1,7 +1,7 @@
 1. boswars
 1. celestia
 1. dolphin-emu
-1. fatrat
+1. fatrat (fedora atmış depodan 2013 ten beri hareket yok)
 1. ffmpegthumbs
 1. freecad
 1. FusionSound
