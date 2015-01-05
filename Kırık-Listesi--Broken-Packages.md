@@ -5,13 +5,10 @@
 1. ffmpegthumbs
 1. freecad
 1. FusionSound
-1. + gnuplot
 1. grive
 1. hedgewars
 1. k3b
 1. kid3
-1. + kig
-1. + libkolab
 1. lilypond
 1. lyx
 1. megaglest
