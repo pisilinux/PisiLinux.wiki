@@ -8,7 +8,6 @@
 1. grive
 1. hedgewars
 1. k3b
-1. kid3
 1. lilypond
 1. lyx
 1. megaglest
