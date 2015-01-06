@@ -15,7 +15,7 @@
 1. openscam
 1. OpenSceneGraph
 1. pingus
-1. plplot
+1. plplot (listeden kaldırmayı mı unuttum acaba farm depoda derlenmiş halde duruyor.)
 1. qbittorrent (boost hatası)
 1. simplescreenrecorder
 1. smc
