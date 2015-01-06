@@ -3,7 +3,7 @@
 1. dolphin-emu
 1. fatrat (fedora atmış depodan, 2013 ten beri hareket yok)
 1. ffmpegthumbs
-1. freecad
+1. freecad (shikoben, pyside gibi yeni paketlere ihtiyaç duyuyor)
 1. FusionSound
 1. grive
 1. hedgewars
