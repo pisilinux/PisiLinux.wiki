@@ -18,7 +18,7 @@
 1. python-gdal
 1. qbittorrent (boost hatası)
 1. qgis
-1. qlandkartegt
+1. + qlandkartegt and has build dep gdal version bump.
 1. scm
 1. + scribus
 1. simplescreenrecorder
