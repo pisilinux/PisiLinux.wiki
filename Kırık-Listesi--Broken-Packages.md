@@ -1,5 +1,5 @@
 1. boswars
-1. cegui
+1. ++cegui
 1. celestia
 1. dolphin-emu
 1. ffmpegthumbs
