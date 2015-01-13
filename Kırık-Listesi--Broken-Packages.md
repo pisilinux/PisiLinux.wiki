@@ -3,7 +3,7 @@
 1. celestia
 1. dolphin-emu
 1. ffmpegthumbs
-1. freecad (shikoben, pyside gibi yeni paketlere ihtiyaç duyuyor)
+1. freecad (shikoben, pyside paketlerini bekliyor)
 1. FusionSound
 1. grive
 1. hedgewars
