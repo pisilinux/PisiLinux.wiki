@@ -13,7 +13,6 @@
 1. qbittorrent (boost hatası)
 1. qgis
 1. scm
-1. task
 1. violetland
 1. wesnoth
 1. widelands
