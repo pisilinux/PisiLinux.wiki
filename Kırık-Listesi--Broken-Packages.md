@@ -1,6 +1,5 @@
 1. boswars
 1. celestia (source en son 2011-06-06 de yayınlanmış, en son 2013-04-25 de commit edilmiş)
-1. freecad (shikoben, pyside paketleri hazır)
 1. FusionSound
 1. grive
 1. hedgewars
