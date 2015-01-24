@@ -8,7 +8,6 @@
 1. openscam
 1. OpenSceneGraph
 1. pingus
-1. postgis
 1. qbittorrent (boost hatası)
 1. qgis
 1. scm
