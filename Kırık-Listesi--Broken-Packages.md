@@ -9,7 +9,6 @@
 1. OpenSceneGraph
 1. pingus
 1. qbittorrent (boost hatası)
-1. qgis
 1. scm
 1. violetland
 1. widelands
