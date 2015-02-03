@@ -4,7 +4,7 @@
 1. hedgewars
 1. lyx (texlive-2014'ün hazır olması beklenecek)
 1. megaglest
-1. openscam
+1. openscam +
 1. OpenSceneGraph
 1. pingus
 1. qbittorrent (boost hatası)
