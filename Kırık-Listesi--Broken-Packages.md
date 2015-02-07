@@ -1,26 +1,24 @@
-1. boswars
-1. celestia (source en son 2011-06-06 de yayınlanmış, en son 2013-04-25 de commit edilmiş)
-1. clementine
-1. fatrat
-1. flightgear
-1. FusionSound
-1. hedgewars
-1. libtorrent
-1. lilypond
-1. lyx (texlive-2014'ün hazır olması beklenecek)
-1. megaglest
-1. mixxx
-1. mumble-server
-1. netcdf
-1. pingus
-1. pokerth
-1. python-pytables 
-1. qbittorrent (boost hatası)
-1. retroshare-cli
-1. scm
-1. scientificpython
-1. simgear
-1. smc
-1. violetland
-1. widelands
-1. xmoto
+1. boswars (broken by lua51 | lua)
+1. celestia (broken by lua51 | lua) **source en son 2011-06-06 de yayınlanmış, en son 2013-04-25 de commit edilmiş**
+1. clementine (broken by protobuf)
+1. fatrat (broken by boost-1.55.0)
+1. flightgear (broken by OpenSceneGraph)
+1. FusionSound (broken by ffmpeg)
+1. hedgewars (broken by ffmpeg,lua51 | lua)
+1. libtorrent (it needs libtorrent-rasterbar.so.7 from libtorrent-0.16.19)
+1. lilypond (it needs libguile.so.17, but libguile.so.17 not belongs to any installed package.)
+1. lyx (broken by boost-1.55.0) **texlive-2014'ün hazır olması beklenecek**
+1. megaglest (broken by lua51 | lua)
+1. mixxx (broken by protobuf)
+1. mumble-server (broken by protobuf)
+1. netcdf (broken by hdf5)
+1. pingus (broken by boost-1.55.0)
+1. pokerth (broken by protobuf)
+1. python-pytables (broken by hdf5)
+1. qbittorrent (broken by boost-1.55.0, libtorrent)(boost hatası)
+1. retroshare-cli (broken by protobuf)
+1. scientificpython (broken by libhdf5)
+1. simgear (broken by OpenSceneGraph)
+1. smc (broken by boost-1.55.0)
+1. widelands (broken by lua51 | lua)
+1. xmoto (broken by lua51 | lua)
