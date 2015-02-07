@@ -1,24 +1,28 @@
-1. boswars (broken by lua51 | lua)
-1. celestia (broken by lua51 | lua) **source en son 2011-06-06 de yayınlanmış, en son 2013-04-25 de commit edilmiş**
-1. clementine (broken by protobuf)
-1. fatrat (broken by boost-1.55.0)
-1. flightgear (broken by OpenSceneGraph)
-1. FusionSound (broken by ffmpeg)
-1. hedgewars (broken by ffmpeg,lua51 | lua)
-1. libtorrent (it needs libtorrent-rasterbar.so.7 from libtorrent-0.16.19)
-1. lilypond (it needs libguile.so.17, but libguile.so.17 not belongs to any installed package.)
-1. lyx (broken by boost-1.55.0) **texlive-2014'ün hazır olması beklenecek**
-1. megaglest (broken by lua51 | lua)
-1. mixxx (broken by protobuf)
-1. mumble-server (broken by protobuf)
-1. netcdf (broken by hdf5)
-1. pingus (broken by boost-1.55.0)
-1. pokerth (broken by protobuf)
-1. python-pytables (broken by hdf5)
-1. qbittorrent (broken by boost-1.55.0, libtorrent)(boost hatası)
-1. retroshare-cli (broken by protobuf)
-1. scientificpython (broken by libhdf5)
-1. simgear (broken by OpenSceneGraph)
-1. smc (broken by boost-1.55.0)
-1. widelands (broken by lua51 | lua)
-1. xmoto (broken by lua51 | lua)
+**Sevgili geliştiriciler aşağıdaki kırık paketler duruma göre sürüm yükseltilecek veya yeniden inşa edilecek. Dikkat edilmesi gereken konu ise her durumda paketlerin yerelde derlendikten sonra github'a gönderilmesidir.**
+
+**_Dear Developers, following broken packages will version bump or rebuild according to the condition. The attetion to issues that each case compile them on locale and then commit to github._**
+
+1. boswars _(broken by lua51 | lua)_
+1. celestia _(broken by lua51 | lua)_ **source en son 2011-06-06 de yayınlanmış, en son 2013-04-25 de commit edilmiş**
+1. clementine _(broken by protobuf)_
+1. fatrat _(broken by boost-1.55.0)_
+1. flightgear _(broken by OpenSceneGraph)_
+1. FusionSound _(broken by ffmpeg)_
+1. hedgewars _(broken by ffmpeg,lua51 | lua)_
+1. libtorrent _(it needs libtorrent-rasterbar.so.7 from libtorrent-0.16.19)_
+1. lilypond _(it needs libguile.so.17, but libguile.so.17 not belongs to any installed package.)_
+1. lyx _(broken by boost-1.55.0)_ **texlive-2014'ün hazır olması beklenecek**
+1. megaglest _(broken by lua51 | lua)_
+1. mixxx _(broken by protobuf)_
+1. mumble-server _(broken by protobuf)_
+1. netcdf _(broken by hdf5)_
+1. pingus _(broken by boost-1.55.0)_
+1. pokerth _(broken by protobuf)_
+1. python-pytables _(broken by hdf5)_
+1. qbittorrent _(broken by boost-1.55.0, libtorrent)_(boost hatası)
+1. retroshare-cli _(broken by protobuf)_
+1. scientificpython _(broken by libhdf5)_
+1. simgear _(broken by OpenSceneGraph)_
+1. smc _(broken by boost-1.55.0)_
+1. widelands _(broken by lua51 | lua)_
+1. xmoto _(broken by lua51 | lua)_
