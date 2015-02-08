@@ -1,6 +1,6 @@
-**Sevgili geliştiriciler aşağıdaki kırık paketler duruma göre sürüm yükseltilecek veya yeniden inşa edilecek. Dikkat edilmesi gereken konu ise her durumda paketlerin yerelde derlendikten sonra github'a gönderilmesidir.**
+**Sevgili geliştiriciler aşağıdaki kırık paketler duruma göre sürüm yükseltilecek veya yeniden inşa edilecek. Dikkat edilmesi gereken konu ise her durumda paketlerin yerelde derlendikten ve revdep-rebuild ile kırık paket kontrolü yapıldıktan sonra github'a gönderilmesidir.**
 
-**_Dear Developers, following broken packages will version bump or rebuild according to the condition. The attetion to issues that each case compile them on locale and then commit to github._**
+**_Dear Developers, following broken packages will version bump or rebuild according to the condition. The attetion to issues that each case compile them on locale and check broken packages via revdep-rebuild command.Finaly,commit to github._**
 
 1. boswars _(broken by lua51 | lua)_
 1. celestia _(broken by lua51 | lua)_ **source en son 2011-06-06 de yayınlanmış, en son 2013-04-25 de commit edilmiş**
