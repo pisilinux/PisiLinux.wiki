@@ -28,8 +28,6 @@ _Dear Developers, following broken packages will version bump or rebuild accordi
 1. mixxx _(broken by protobuf)_
 1. mumble-server _(broken by protobuf)_
 1. netcdf _(broken by hdf5)_
-1. pingus _(broken by boost-1.55.0)_ +
-1. pokerth _(broken by protobuf)_ +
 1. python-pytables _(broken by hdf5)_
 1. qbittorrent _(broken by boost-1.55.0, libtorrent)_(boost hatası)
 1. retroshare-cli _(broken by protobuf)_ +
