@@ -21,13 +21,11 @@ _Dear Developers, following broken packages will version bump or rebuild accordi
 1. flightgear _(broken by OpenSceneGraph)_
 1. FusionSound _(broken by ffmpeg)_
 1. hedgewars _(broken by ffmpeg,lua51 | lua)_
-1. libtorrent _(it needs libtorrent-rasterbar.so.7 from libtorrent-0.16.19)_
 1. lilypond _(it needs libguile.so.17, but libguile.so.17 not belongs to any installed package.)_
 1. lyx _(broken by boost-1.55.0)_ **texlive-2014'ün hazır olması beklenecek**
 1. megaglest _(broken by lua51 | lua)_
 1. mixxx _(broken by protobuf)_
 1. mumble-server _(broken by protobuf)_
-1. netcdf _(broken by hdf5)_
 1. python-pytables _(broken by hdf5)_
 1. qbittorrent _(broken by boost-1.55.0, libtorrent)_(boost hatası)
 1. retroshare-cli _(broken by protobuf)_ +
