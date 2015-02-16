@@ -41,4 +41,4 @@ pisilinux'u chroot olarak kullanmak için kurulumdan sonra http://www.sudrap.org
 ## Others
 * [Artwork_Dutch](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Artwork-richtlijnen-(Dutch))
 * [Artwork_German Language](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Artwork-Richtlinien-(German-Language))
-* [Schließen Sie sich der PisiLinux](https://github.com/pisilinux/PisiLinux/wiki/Sie-haben-Interesse-an-Pisi-Linux%3F-Und-w%C3%BCrden-uns-gerne-Helfen)
+* [Schließen Sie sich dem PisiLinux Team an](https://github.com/pisilinux/PisiLinux/wiki/Sie-haben-Interesse-an-Pisi-Linux%3F-Und-w%C3%BCrden-uns-gerne-Helfen)
