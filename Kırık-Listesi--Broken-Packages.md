@@ -15,7 +15,6 @@ _Dear Developers, following broken packages will version bump or rebuild accordi
 **KIRIK PAKETLER/BROKEN PACKAGES**
 
 1. boswars........... _(broken by lua51 | lua)_
-1. celestia.......... _(broken by lua51 | lua)_ **source en son 2011-06-06 de yayınlanmış, en son 2013-04-25 de commit edilmiş**
 1. fatrat............ _(broken by boost-1.55.0)_
 1. FusionSound....... _(broken by ffmpeg)_
 1. hedgewars......... _(broken by ffmpeg,lua51 | lua)_
