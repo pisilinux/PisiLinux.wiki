@@ -4,19 +4,24 @@ Pisi Linux evolved not as an offshoot but as a distribution in its own right, an
 
 * [About](https://github.com/pisilinux/PisiLinux/wiki/About)
 * [Team](https://github.com/pisilinux/PisiLinux/wiki/Team)
+* [Join Us](https://github.com/pisilinux/PisiLinux/wiki/You-might-be-interested-in-Pisi-Linux%3F-And-we-would-be-help%3F)
+* [Pisi Linux'a destek olun](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux%27a-Destek-Olmak-%C4%B0ster-misiniz%3F)
 
 ## Users
 * [Download](https://github.com/pisilinux/PisiLinux/wiki/Download)
 * [Pisi Linux installation guide] (https://github.com/pisilinux/PisiLinux/wiki/installationguide)
 * [Pisi-Linux-Commandline-usage] (https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Commandline-usage/Pisi-Linux-Commandline-usage)
 * [Installation-from-the-Pisi-Linux-Minimal-ISO-in-the-Virtualbox] (https://github.com/pisilinux/PisiLinux/wiki/Installation-from-the-Pisi-Linux-Minimal-ISO-in-the-Virtualbox)
+* [Installation a desktop on the Pisi Linux Minimal ISO in the Virtualbox](https://github.com/pisilinux/PisiLinux/wiki/Installation-a-desktop-on-the-Pisi-Linux-Minimal-ISO-in-the-Virtualbox)
 * [Pisi-Linux-Documentation-as-pdf,-E-Pub-and-mobi] (https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Documentation-as-pdf,-E-Pub-and-mobi)
+*
 
 ## Developers
 * [Howto join the team] (https://github.com/pisilinux/PisiLinux/wiki/Jointheteam)
 * [Howto setup Github] (https://github.com/pisilinux/PisiLinux/wiki/Githubsetup)
 * [Howto add files to Pisi Linux Github] (https://github.com/pisilinux/PisiLinux/wiki/Addfilesgithub)
-
+* [Building a rootfs](https://github.com/pisilinux/PisiLinux/wiki/Building-a-rootfs)
+* [Pull Request](https://github.com/pisilinux/PisiLinux/wiki/How-can-i-make-a-Pull-Request)
 
 ## Turkish
 [TAKIM PROTOKOLÜ](https://github.com/pisilinux/PisiLinux/wiki/Tak%C4%B1m-Yap%C4%B1lanmas%C4%B1)
