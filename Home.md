@@ -17,11 +17,15 @@ Pisi Linux evolved not as an offshoot but as a distribution in its own right, an
 *
 
 ## Developers
+* [Artwork Guidelines](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Artwork-Guidelines)
+* [Broken Packages/Kırık Listesi](https://github.com/pisilinux/PisiLinux/wiki/K%C4%B1r%C4%B1k-Listesi--Broken-Packages)
+*[Documentation](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Documentation-as-pdf,-E-Pub-and-mobi)
 * [Howto join the team] (https://github.com/pisilinux/PisiLinux/wiki/Jointheteam)
 * [Howto setup Github] (https://github.com/pisilinux/PisiLinux/wiki/Githubsetup)
 * [Howto add files to Pisi Linux Github] (https://github.com/pisilinux/PisiLinux/wiki/Addfilesgithub)
 * [Building a rootfs](https://github.com/pisilinux/PisiLinux/wiki/Building-a-rootfs)
 * [Pull Request](https://github.com/pisilinux/PisiLinux/wiki/How-can-i-make-a-Pull-Request)
+* [Team Description](https://github.com/pisilinux/PisiLinux/wiki/Team-Description-1)
 
 ## Turkish
 [TAKIM PROTOKOLÜ](https://github.com/pisilinux/PisiLinux/wiki/Tak%C4%B1m-Yap%C4%B1lanmas%C4%B1)
@@ -35,3 +39,7 @@ Pisi Linux evolved not as an offshoot but as a distribution in its own right, an
 pisilinux'u chroot olarak kullanmak için kurulumdan sonra http://www.sudrap.org/paste/text/213275/ burdakileri yapın.
 
 -lm linkleme hatası için shelltools.system("./configure --prefix=/usr LDFLAGS=-lm") kullanalım.
+## Others
+* [Artwork_Dutch](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Artwork-richtlijnen-(Dutch))
+* [Artwork_German Language](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Artwork-Richtlinien-(German-Language))
+* [Schließen Sie sich der PisiLinux](https://github.com/pisilinux/PisiLinux/wiki/Sie-haben-Interesse-an-Pisi-Linux%3F-Und-w%C3%BCrden-uns-gerne-Helfen)
