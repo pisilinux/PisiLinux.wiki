@@ -15,7 +15,6 @@ _Dear Developers, following broken packages will version bump or rebuild accordi
 **KIRIK PAKETLER/BROKEN PACKAGES**
 
 1. boswars........... _(broken by lua51 | lua)_
-1. clementine ....... _(broken by protobuf)_
 1. fatrat............ _(broken by boost-1.55.0)_
 1. FusionSound....... _(broken by ffmpeg)_
 1. hedgewars......... _(broken by ffmpeg,lua51 | lua)_
