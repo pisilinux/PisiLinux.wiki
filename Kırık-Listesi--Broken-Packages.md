@@ -19,7 +19,7 @@ _Dear Developers, following broken packages will version bump or rebuild accordi
 1. fatrat............ _(broken by boost-1.55.0)_
 1. FusionSound....... _(broken by ffmpeg)_
 1. hedgewars......... _(broken by ffmpeg,lua51 | lua)_
-1. licq.............. _(broken by it needs libgloox.so.12 from gloox-1.0.10)_
+1. licq.............. _(broken by it needs libgloox.so.12 from gloox-1.0.10)_+
 1. lilypond.......... _( it needs libguile.so.17, but libguile.so.17 not belongs to any installed package. kırık değil guile17 kurulu değil)_
 1. megaglest......... _(broken by lua51 | lua)_
 1. mixx.............. _(broken by protobuf)_
