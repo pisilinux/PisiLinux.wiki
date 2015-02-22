@@ -19,7 +19,6 @@ _Dear Developers, following broken packages will version bump or rebuild accordi
 1. megaglest......... _(broken by lua51 | lua)_
 1. mumble............ _(broken by protobuf)_
 1. mumble-server..... _(broken by protobuf)_
-1. pokerth........... _(broken by protobuf)_
 1. qbittorrent....... _(broken by boost-1.55.0, libtorrent)_(boost hatası)
 1. widelands......... _(broken by lua51 | lua)_
 1. xmoto............. _(broken by lua51 | lua)_
