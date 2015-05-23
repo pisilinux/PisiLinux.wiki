@@ -21,7 +21,7 @@ Sie fühlen sich jetzt angesprochen und sagen das ist genau das richtige für mi
 
 Für die erste Kontaktaufnahme gehen Sie im IRC Freenode auf #pisi-devel und sprechen Sie mit yusuf oder obsoleteman.
 
-Wir bitten auch alle die uns Helfen möchten, eine E-Mail mit einer kurzen Selbstbeschreibung  an admins@pisilinux.org zu schicken, damit wir wissen mit wem wir es zu tun haben.
+Wir bitten auch alle die uns Helfen möchten, eine E-Mail mit einer kurzen Selbstbeschreibung  an admin@pisilinux.org zu schicken, damit wir wissen mit wem wir es zu tun haben.
 
 Für die Arbeiten mit Pisi Linux benötigen sie einen GitHub Account, Sie können unter [GitHub](https://github.com/) sich einen kostenlosen Account anlegen.
 
