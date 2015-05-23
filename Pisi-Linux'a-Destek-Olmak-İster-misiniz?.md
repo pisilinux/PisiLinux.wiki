@@ -11,7 +11,7 @@ Yukarıda özetlediğimiz gibi Pisi Linux'ta ilginizi çekecek farklı işler va
 Tüm bunları okuduktan sonra Pisi Linux için katkı vermeye karar verdiniz ve bizimle temas kurmak istiyorsanız,
 - Öncelikle Pisi Linux ile çalışmak için [buradan](https://github.com) bir GitHub hesabı açmalısınız(ücretsizdir).
 - Sonra IRC Freenode sunucusunda bulunan #pisi-devel kanalında yusuf veya obsoleteman ile temas kurmalısınız
-- admins@pisilinux.org adresine kendinizi tanıtan ve katkı vermek istediğiniz konuları belirten bir e-posta atınız.
+- admin@pisilinux.org adresine kendinizi tanıtan ve katkı vermek istediğiniz konuları belirten bir e-posta atınız.
 - Son olarak GitHub'ı nasıl yapılandıracağınıza dair yazıyı [buradan](https://github.com/pisilinux/PisiLinux/wiki/Githubsetup) okuyabilirsiniz.
 
 Sizleri Pisi Linux'un bir üyesi olarak görmekten memnuniyet duyarız. Yapılabilecek tüm katkılar bizim için değerlidir.
