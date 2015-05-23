@@ -27,7 +27,7 @@ You feel attracted now and say that is exactly the right for me, then read on ho
 
 * For the next step go to the IRC Freenode on #pisi-devel and speak with yusuf or obsoleteman.
 
-* A please to all helpers write an E-Mail with an Introducing of yourself and send it to admins@pisilinux.org so know we who will help us.
+* A please to all helpers write an E-Mail with an Introducing of yourself and send it to admin@pisilinux.org so know we who will help us.
 
 * As last step can you read here [GitHub Setup](https://github.com/pisilinux/PisiLinux/wiki/Githubsetup) how you must setup the GitHub for the work.
 
