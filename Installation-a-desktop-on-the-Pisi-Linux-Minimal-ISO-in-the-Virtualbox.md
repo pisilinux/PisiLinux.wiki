@@ -48,8 +48,9 @@ after that give in<br />
 <br />
 then the next commands<br />
 <br />
-`sudo pisi it xinit`<br />
 `sudo pisi it xkeyboard-config`<br />
+<br />
+`sudo pisi it xinit`<br />
 <br />
 after this command you can install the Desktop of your choice which one you like (here as Example Mate)<br />
 <br />
