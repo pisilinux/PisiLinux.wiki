@@ -129,7 +129,7 @@ Documentation, Artwork, Packaging, Social Media, Promotion
 
 Many thanks goes to our Sponsors for the Pisi Linux Website and the Farm Server to
 
-nekil Hosting [nekil Hosting](https://www.nekil.com/index.html)
+[nekil Hosting](https://www.nekil.com/index.html)
 
 and to the
 
