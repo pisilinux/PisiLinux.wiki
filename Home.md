@@ -17,7 +17,7 @@ Pisi Linux evolved not as an offshoot but as a distribution in its own right, an
 
 ## Developers
 * [Artwork Guidelines](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Artwork-Guidelines)
-* [Broken Packages/Kırık Listesi](https://github.com/pisilinux/PisiLinux/wiki/K%C4%B1r%C4%B1k-Listesi--Broken-Packages)
+* [How to fix broken packages/Kırık paketler nasıl düzeltilir](https://github.com/pisilinux/PisiLinux/wiki/K%C4%B1r%C4%B1k-Listesi--Broken-Packages)
 * [Documentation](https://github.com/pisilinux/PisiLinux/wiki/Pisi-Linux-Documentation-as-pdf,-E-Pub-and-mobi)
 * [Howto join the team] (https://github.com/pisilinux/PisiLinux/wiki/Jointheteam)
 * [Howto setup Github] (https://github.com/pisilinux/PisiLinux/wiki/Githubsetup)
