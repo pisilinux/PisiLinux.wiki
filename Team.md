@@ -51,6 +51,10 @@ Artwork
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
 Documentation, Artwork, Packaging, Social Media, Promotion
 
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Varol MAKSUTOĞLU (waroi)</font>** <br>
+Packaging, Social Media, Wiki, Artwork
+Artwork
+
 ## Contributors
 Pisi Linux continues to improve and develop thanks to the tireless efforts of the following fine people.
 
@@ -64,7 +68,7 @@ Packaging
 Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Onur ASLAN (aslanon)</font>** <br>
-Artwork
+
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Kamil ATLI (suvari)</font>** <br>
 Packaging
@@ -108,3 +112,17 @@ Website, Social Media
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">ali kandemir (ali.kandemir)</font>** <br>
 PR Marketing
+
+## Social Media / PR Maketing
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Muhammet Dilmaç (m.dilmac)</font>** <br>
+Website, Social Media 
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">ali kandemir (ali.kandemir)</font>** <br>
+PR Marketing
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Varol MAKSUTOĞLU (waroi)</font>** <br>
+Packaging, Social Media, Wiki, Artwork
+
+![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
+Documentation, Artwork, Packaging, Social Media, Promotion
