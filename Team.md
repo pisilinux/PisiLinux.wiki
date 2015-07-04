@@ -126,3 +126,13 @@ Packaging, Social Media, Wiki, Artwork
 
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
 Documentation, Artwork, Packaging, Social Media, Promotion
+
+## Sponsoring
+
+Many thanks goes to our Sponsor for the Pisi Linux Website 
+
+Pamukkale Üniversitesi 	[Pamukkale Üniversitesi ](http://www.pau.edu.tr/)
+
+Special thanks to Volkan Oransoy 
+
+contact Mail  volkan.oransoy@ni.net.tr
