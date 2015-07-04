@@ -51,7 +51,7 @@ Documentation, Artwork, Packaging, Social Media, Promotion
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Varol MAKSUTOĞLU (waroi)</font>** <br>
 Packaging, Social Media, Wiki, Artwork
-Artwork
+
 
 ## Contributors
 Pisi Linux continues to improve and develop thanks to the tireless efforts of the following fine people.
