@@ -75,3 +75,6 @@ Artwork
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Muhammet Dilmaç (m.dilmac)</font>** <br>
 Website, Social Media 
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">ali kandemir (ali.kandemir)</font>** <br>
+PR Marketing
