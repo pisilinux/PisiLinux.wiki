@@ -11,12 +11,3 @@ _Dear Developers, following broken packages will version bump or rebuild accordi
 1. Install rev-dep of packages
 1. Check broken packages via revdep-rebuild command.
 1. Finaly,commit to github.
-
-**KIRIK PAKETLER/BROKEN PACKAGES**
-
-1. FusionSound....... _(broken by ffmpeg)_
-1. megaglest......... _(broken by lua51 | lua)_
-1. mumble............ _(broken by protobuf)_
-1. mumble-server..... _(broken by protobuf)_
-1. widelands......... _(broken by lua51 | lua)_
-1. xmoto............. _(broken by lua51 | lua)_
