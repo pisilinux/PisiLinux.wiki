@@ -135,6 +135,5 @@ and to the
 
 [Pamukkale Üniversitesi ](http://www.pau.edu.tr/)
 
-Special thanks to Volkan Oransoy 
+Special thanks to Mr.Volkan Oransoy 
 
-contact Mail  volkan.oransoy@ni.net.tr
