@@ -127,7 +127,11 @@ Documentation, Artwork, Packaging, Social Media, Promotion
 
 ## Sponsoring
 
-Many thanks goes to our Sponsor for the Pisi Linux Website 
+Many thanks goes to our Sponsors for the Pisi Linux Website and the Farm Server to
+
+nekil Hosting [nekil Hosting](https://www.nekil.com/index.html)
+
+and to the
 
 Pamukkale Üniversitesi 	[Pamukkale Üniversitesi ](http://www.pau.edu.tr/)
 
