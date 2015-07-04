@@ -40,8 +40,6 @@ Packaging, Development
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Muhammet Dilmaç (m.dilmac)</font>** <br>
 Website, Social Media, Development
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Vedat DEMİR (vedat)</font>** <br>
-Packaging
 
 ## Artworkers
 
