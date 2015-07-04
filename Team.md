@@ -133,7 +133,7 @@ Many thanks goes to our Sponsors for the Pisi Linux Website and the Farm Server 
 
 and to the
 
-Pamukkale Üniversitesi 	[Pamukkale Üniversitesi ](http://www.pau.edu.tr/)
+[Pamukkale Üniversitesi ](http://www.pau.edu.tr/)
 
 Special thanks to Volkan Oransoy 
 
