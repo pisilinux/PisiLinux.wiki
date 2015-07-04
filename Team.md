@@ -31,6 +31,9 @@ Development, packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ertuğrul ERATA (ertugrul)</font>** <br>
 Packaging, Development
 
+![](http://mate-desktop.org/assets/img/flags/32/Sweden.png)&nbsp;&nbsp;**<font size="4">İlker MANAP (ilkermanap)</font>** <br>
+Packaging, Development
+
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ayhan YALÇINSOY (ayhanyalcinsoy) </font>** <br>
 Packaging, Development
 
