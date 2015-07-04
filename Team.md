@@ -70,11 +70,34 @@ Packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Harun GÜLTEKİN (hrngultekin)</font>** <br>
 Packaging
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Mehmet SÜTCÜ (prdsmehmetstc)</font>** <br>
-Artwork
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Muhammet Dilmaç (m.dilmac)</font>** <br>
 Website, Social Media 
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">ali kandemir (ali.kandemir)</font>** <br>
 PR Marketing
+
+## Developers
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Yusuf AYDEMİR (yusuf)</font>** <br>
+Packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Osman ERKAN (namso-01)</font>** <br>
+Development, packaging
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ertuğrul ERATA (ertugrul)</font>** <br>
+Packaging, Development
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ayhan YALÇINSOY (ayhanyalcinsoy) </font>** <br>
+Packaging, Development
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Muhammet Dilmaç (m.dilmac)</font>** <br>
+Website, Social Media, Development
+
+## Artworkers
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Mehmet SÜTCÜ (prdsmehmetstc)</font>** <br>
+Artwork
+
+![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
+Documentation, Artwork, Packaging, Social Media, Promotion
