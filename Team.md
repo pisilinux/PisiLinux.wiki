@@ -41,7 +41,7 @@ Packaging, Development
 Website, Social Media, Development
 
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
-Documentation, Artwork, Packaging, Social Media, Promotion, Website
+Documentation, Artwork, Packaging, Social Media, Promotion, Website, Development
 
 
 ## Artworkers
