@@ -40,6 +40,9 @@ Packaging, Development
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Muhammet Dilmaç (m.dilmac)</font>** <br>
 Website, Social Media, Development
 
+![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
+Documentation, Artwork, Packaging, Social Media, Promotion, Website
+
 
 ## Artworkers
 
@@ -136,4 +139,3 @@ and to the
 [Pamukkale Üniversitesi ](http://www.pau.edu.tr/)
 
 Special thanks to Mr.Volkan Oransoy 
-
