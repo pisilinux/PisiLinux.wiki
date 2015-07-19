@@ -92,6 +92,9 @@ PR Marketing
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
 Social Media, Promotion in other Language
 
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Vedat DEMİR (vedat)</font>** <br>
+Webpages such as Trello
+
 ## Testing
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ali Cengiz Kurt (cengiz)</font>** <br>
