@@ -1,7 +1,9 @@
 ADIM ADIM DOCKER İLE DERLEME
 
-1. main ve core  depolarını kendi github sayfana **fork**la
-1. fork yaptıklarını,
+main ve core  depolarını kendi github sayfana **fork**la,
+
+fork yaptıklarını,
+
 `git clone git@github.com:kullanıcı_adı/main.git`
 
 gibi, kendi adın neyse ona göre düzenle,
