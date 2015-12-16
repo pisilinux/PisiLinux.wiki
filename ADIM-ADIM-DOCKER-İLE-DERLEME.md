@@ -1,12 +1,15 @@
 ADIM ADIM DOCKER İLE DERLEME
 
-main ve core  depolarını kendi github sayfana forkla
+main ve core  depolarını kendi github sayfana **fork**la
 fork yaptıklarını,
-`git clone git@github.com:suvari/main.git`       gibi, kendi adın neyse ona göre düzenle
-`git config --global user.name "......"`  (github ismin)
-`git config --global user.email "......"` (mail adresiniz)
+`git clone git@github.com:kullanıcı_adı/main.git`
 
-sonra   **/home/suvari/**  dizinine     **pisi-2.0**    isminde bir klasör aç
+gibi, kendi adın neyse ona göre düzenle,
+
+`git config --global user.name "......"`
+`git config --global user.email "......"`
+
+sonra   **/home/kullanıcı_adı/**  dizinine     **pisi-2.0**    isminde bir klasör aç
 pisi-2.0  bu klasörün içine clone yaptığın main ve core klasörlerini at, **hatta buraya doğrudan clone et**
 
 sonra core dosyasının içine gir
@@ -27,12 +30,14 @@ _**gelelim docker bağlamaya**_
 
 konsole aç
 
-`sudo docker -d -s overlay`    bu komuttan sonra **YENİ** bir konsole sayfası aç 
+`sudo docker -d -s overlay`
+bu komuttan sonra **YENİ** bir konsole sayfası aç 
 `sudo docker pull ertugerata/pisi-chroot-farm`
 
-`sudo docker run -v /home/suvari/pisi-2.0:/git -v /home/suvari/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd ertugerata/pisi-chroot-farm bash`
+`sudo docker run -v /home/kullanıcı_adı/pisi-2.0:/git -v /home/kullanıcı_adı/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd ertugerata/pisi-chroot-farm bash`
 
-`sudo docker ps`   bu komuttan sonra çıkan konteynır_adı her ne ise ona **dikkat** ederek,
+`sudo docker ps`
+bu komuttan sonra çıkan konteynır_adı her ne ise ona **dikkat** ederek,
 `sudo docker attach konteynır_adı`
 `service dbus start`
 `pisi ur`
@@ -62,8 +67,11 @@ Paketin Işleri Bitince, Yeni Pakete Geçmeden, sonradan kurduğumuz dependency 
 
 çıkarken:
 yeni bir konsol penceresi açıp,
-`sudo docker stop  konteyner-id`  konteyner-id, çalışırken kullandığımız konsol penceresinde var,
+`sudo docker stop  konteyner-id`
+konteyner-id, çalışırken kullandığımız konsol penceresinde var,
+
 hazir durdurmusken,  
-`sudo docker rm  konteyner-id`    ile  de silebilirsiniz. 
+`sudo docker rm  konteyner-id`
+ile  de silebilirsiniz. 
 
 Artık [Pull-Request](https://github.com/pisilinux/PisiLinux/wiki/How-can-i-make-a-Pull-Request) göndermeye hazırız.
