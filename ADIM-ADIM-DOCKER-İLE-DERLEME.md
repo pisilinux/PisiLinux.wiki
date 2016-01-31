@@ -6,7 +6,7 @@ fork yaptıklarını,
 
 `git clone git@github.com:kullanıcı_adı/main.git`
 
-gibi, kendi adın neyse ona göre düzenle,
+gibi, kendi adın neyse ona göre düzenle, klonla,
 
 `git config --global user.name "......"`
 
@@ -42,7 +42,7 @@ _**gelelim docker bağlamaya**_
 
 konsole aç
 
-`sudo docker -d -s overlay`
+`sudo service docker start`
 
 bu komuttan sonra **YENİ** bir konsole sayfası aç 
 
@@ -70,10 +70,6 @@ pisi-2.0 klasörümüzdeki **kpat** adlı paketi şöyle derliyoruz:
 
 derlediğimiz paketin, runtime dependency lerini anlamak için;
 
-`pisi it pisilinux-dev-tools --ignore-safety`
-
-artık checkelf alabiliriz,
-
 az önce yaptığımız paketi kuruyoruz,
 
 `pisi it kpat......pisi --ignore-safety`
@@ -91,7 +87,7 @@ Paketin Işleri Bitince, Yeni Pakete Geçmeden, sonradan kurduğumuz dependency 
 
 çıkarken:
 
-yeni bir konsol penceresi açıp,
+**yeni** bir konsol penceresi açıp,
 
 `sudo docker stop  konteyner-id`
 
@@ -104,3 +100,5 @@ hazir durdurmusken,
 ile  de silebilirsiniz. 
 
 Artık [Pull-Request](https://github.com/pisilinux/PisiLinux/wiki/How-can-i-make-a-Pull-Request) göndermeye hazırız.
+
+DİKKAT: Sonraki docker kullanımları için, "gelelim docker bağlamaya.." satırından sonrakilerin uygulanması yeterli.
