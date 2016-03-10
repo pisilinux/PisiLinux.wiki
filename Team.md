@@ -5,43 +5,55 @@ Pisi Linux is brought to you by an a international groups of developers, transla
 Pisi Linux was founded by the following people:
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Serdar SOYTETİR (obsoleteman)</font>** <br>
-Team captain, project management, development, packaging
+Honorary Team Member
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4"> Erdinç GÜLTEKİN (erdinc)</font>** <br>
-project management, development, packaging
+Honorary Team Member
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Osman ERKAN (namso-01)</font>** <br>
 Development, packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Yusuf AYDEMİR (yusuf)</font>** <br>
-Packaging
+Development, Kaptan, Chief Developer, Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Poland.png)&nbsp;&nbsp;**<font size="4">Marcin BOJARA(marcin-)</font>** <br>
-Development, packaging
-
+Honorary Team Member
 
 ## Developers
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Yusuf AYDEMİR (yusuf)</font>** <br>
-Packaging
-
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Osman ERKAN (namso-01)</font>** <br>
-Development, packaging
+Packaging, Chief Developer, Kaptan
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ertuğrul ERATA (ertugrul)</font>** <br>
-Packaging, Development
+Packaging, Chief Developer, 
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Osman ERKAN (namso-01)</font>** <br>
+Development, Packaging, Forum Leader, Website
+
 
 ![](http://mate-desktop.org/assets/img/flags/32/Sweden.png)&nbsp;&nbsp;**<font size="4">İlker MANAP (ilkermanap)</font>** <br>
-Packaging, Development
+Development, (Programmer)
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ayhan YALÇINSOY (ayhanyalcinsoy) </font>** <br>
 Packaging, Development
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Muhammet Dilmaç (m.dilmac)</font>** <br>
-Website, Social Media, Development
+Website, Social Media, Development, (Programmer)
 
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
-Documentation, Artwork, Packaging, Social Media, Promotion, Website, Development
+Documentation, Artwork, Packaging, Social Media, Promotion, Website, Development, Project Coordinator
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Kamil Atil (suvari)</font>** <br>
+Development
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Alihan Öztürk (alihanozturk)</font>** <br>
+Development
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Harun GÜLTEKİN (hrngultekin)</font>** <br>
+Development, Programmer
+
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Metehan ÖZBEK (mthnzbk)</font>** <br>
+Development, Programmer
 
 
 ## Artworkers
@@ -50,7 +62,7 @@ Documentation, Artwork, Packaging, Social Media, Promotion, Website, Development
 Artwork
 
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
-Documentation, Artwork, Packaging, Social Media, Promotion
+Documentation, Artwork, Packaging, Social Media, Promotion, Website, Development, Project Coordinator
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Varol MAKSUTOĞLU (waroi)</font>** <br>
 Packaging, Social Media, Wiki, Artwork
@@ -59,32 +71,17 @@ Packaging, Social Media, Wiki, Artwork
 ## Contributors
 Pisi Linux continues to improve and develop thanks to the tireless efforts of the following fine people.
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Fatih TURGEL (hitaf)</font>** <br>
-Packaging
-
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Aydin DEMİREL (ademirel) </font>** <br>
-Packaging
-
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ayhan YALÇINSOY (ayhanyalcinsoy) </font>** <br>
 Packaging
-
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Onur ASLAN (aslanon)</font>** <br>
-
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Kamil ATLI (suvari)</font>** <br>
 Packaging
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Burak Fazıl ERTURK (BlackSEA-)</font>** <br>
-Packaging
-
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ertuğrul ERATA (ertugrul)</font>** <br>
-Packaging
+Packaging, Chief Developer
 
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
-Documentation, Artwork, Packaging, Social Media, Promotion
-
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Vedat DEMİR (vedat)</font>** <br>
-Packaging
+Documentation, Artwork, Packaging, Social Media, Promotion, Project Coordinator
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ekin DURSUN (onlined)</font>** <br>
 Packaging
@@ -107,12 +104,6 @@ Packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Harun GÜLTEKİN (hrngultekin)</font>** <br>
 Packaging
 
-
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Muhammet Dilmaç (m.dilmac)</font>** <br>
-Website, Social Media 
-
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">ali kandemir (ali.kandemir)</font>** <br>
-PR Marketing
 
 ## Social Media / PR Maketing
 
@@ -139,3 +130,8 @@ and to the
 [Pamukkale Üniversitesi ](http://www.pau.edu.tr/)
 
 Special thanks to Mr.Volkan Oransoy 
+
+and many Thanks to 
+
+[DigitalOcean  ](https://www.digitalocean.com/)
+
