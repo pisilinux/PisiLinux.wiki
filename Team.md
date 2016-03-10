@@ -89,7 +89,7 @@ Packaging
 ![](http://mate-desktop.org/assets/img/flags/32/Germany.png)&nbsp;&nbsp;**<font size="4">Stefan GRONEWOLD (groni)</font>** <br>
 Documentation, Artwork, Packaging, Social Media, Promotion, Project Coordinator
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ekin DURSUN (onlined)</font>** <br>
+![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Hakan YILDIZ (dewil)</font>** <br>
 Packaging
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Alihan ÖZTÜRK (alihanozturk)</font>** <br>
