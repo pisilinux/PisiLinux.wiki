@@ -73,6 +73,7 @@ Pisi Linux continues to improve and develop thanks to the tireless efforts of th
 
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Yusuf AYDEMİR (yusuf)</font>** <br>
 Development, Kaptan, Chief Developer, Packaging
+
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ertuğrul ERATA (ertugrul)</font>** <br>
 Packaging, Chief Developer
 
