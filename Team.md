@@ -131,13 +131,20 @@ Many thanks to all our sponsors for the Pisi Linux Website and the Farm Server
 
 [The Pamukkale University for the Pisi Linux 2.0 Repository](http://www.pau.edu.tr/)
 
+![The Pamukkale University](http://www.pau.edu.tr/themes/pau2015/imgs/logoTR.png)
+
 and to the
 
 [Bulutkare Note: Bulutkare is a native cloud VPS / VDS service IAn initiative that should be supported.](https://bulutkare.com/)
+
+![](https://bulutkare.com/images/logo.png)
 
 Special thanks here to Mr.Volkan Oransoy 
 
 and many Thanks to 
 
 [DigitalOcean for the Pisi Linux Websites and the Forum](https://www.digitalocean.com/)
+
+
+![](https://www.digitalocean.com/assets/images/logos-badges/horizontal-color-3d5b56b3.png)
 
