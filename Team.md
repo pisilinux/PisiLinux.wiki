@@ -127,17 +127,17 @@ Documentation, Artwork, Packaging, Social Media, Promotion
 
 ## Sponsoring
 
-Many thanks goes to our Sponsors for the Pisi Linux Website and the Farm Server to
+Many thanks to all our sponsors for the Pisi Linux Website and the Farm Server 
 
-[nekil Hosting](https://www.nekil.com/index.html)
+[The Pamukkale University for the Pisi Linux 2.0 Repository](http://www.pau.edu.tr/)
 
 and to the
 
-[Pamukkale Üniversitesi ](http://www.pau.edu.tr/)
+[Bulutkare Note: Bulutkare is a native cloud VPS / VDS service IAn initiative that should be supported.](https://bulutkare.com/)
 
-Special thanks to Mr.Volkan Oransoy 
+Special thanks here to Mr.Volkan Oransoy 
 
 and many Thanks to 
 
-[DigitalOcean  ](https://www.digitalocean.com/)
+[DigitalOcean for the Pisi Linux Websites and the Forum](https://www.digitalocean.com/)
 
