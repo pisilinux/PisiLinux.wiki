@@ -1,7 +1,9 @@
 "hint" ve "unmerged.." hatası veren commit nasıl çözülür?
 
 Clone ettiğiniz github repoya, commit vaya "new pull request" gönderdiniz; ancak aynı pakete gönderilen diğer commit ler yüzünden, sizin commit merge edilemedi değil mi? 
+
 "error: commit is not possible because you have unmerged files.."
+
 Satır satır "hint...." hataları da çıkar. 
 
 Çaresi:
