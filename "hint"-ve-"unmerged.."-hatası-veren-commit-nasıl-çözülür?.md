@@ -7,6 +7,7 @@ Clone ettiğiniz github repoya, commit vaya "new pull request" gönderdiniz; anc
 Satır satır "hint...." hataları da çıkar. 
 
 Çaresi:
+
 1. Sorun çıkaran/soruna neden olan specleri, bilgisayarınızdaki ilgili klasörden silin.
 
 2. `git remote -v ` komutu ile repo adınızı öğrenin. Çıkan satırların **ilk kelimeler**i, repo adlarıdır. Örneğin;
