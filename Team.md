@@ -24,9 +24,6 @@ Honorary Team Member
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Yusuf AYDEMİR (yusuf)</font>** <br>
 Packaging, Chief Developer, Kaptan
 
-![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Ertuğrul ERATA (ertugrul)</font>** <br>
-Packaging, Pisi-2.0 Release Manager 
-
 ![](http://mate-desktop.org/assets/img/flags/32/Turkey.png)&nbsp;&nbsp;**<font size="4">Osman ERKAN (namso-01)</font>** <br>
 Development, Packaging, Forum Leader, Website
 
