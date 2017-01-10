@@ -1,3 +1,4 @@
+**ENGLISH**
 * Install openssh: ``sudo pisi it openssh``
 
 * Install git: ``sudo pisi it git``
@@ -17,3 +18,24 @@
 * After that clone the playground folder: ``git clone git@github.com:pisilinux/playground.git``
 
 * All the pisilinux buildfile sources are now local, so happy coding.
+
+**TURKISH**
+* Openssh' yi yükle: ``sudo pisi it openssh``
+
+* Git'i yükle: ``sudo pisi it git``
+
+* Github ssh-keygen oluştur: ``ssh-keygen -t rsa -C "youremailadress“``
+
+* Şu dosyayı aç ~/.ssh/id_rsa.pub ve dosyadaki yazıya GitHub hesabının ssh key'ini ekle.
+
+* Yerel küresel bir kullanıcı adı oluştur: ``git config --global user.name "kullaniciadin"``
+
+* Yerel küresel bir user.mail oluştur: ``git config --global user.email "githubmailadresin"``
+
+* Anasayfanda GitHub kaynakların için bir harita oluştur, öreneğin ismini "github" koy ve o yeni haritaya giriş yap.
+
+* Sonra Pisi Linux GitHub'ını klonla: ``git clone git@github.com:pisilinux/PisiLinux.git``
+
+* Daha sonra playground klasörünü klonla: ``git clone git@github.com:pisilinux/playground.git``
+
+* Tüm Pisi Linux yapı dosyaları artık yerel oldu, mutlu kodlamalar.
