@@ -10,7 +10,7 @@ Repository Operations<br />
 Adding Repositories<br />
 add-repo command with repo-name and repo-address parameters is used in order to add repositories.<br />
 <br />
-[Pisi Linux Commandline Guide.pdf](http://www.mediafire.com/download/yjyyqmyayhfm7h8/Pisi_Linux_Commandline_Guide_-_Stefan_Gronewold(groni).pdf)<br />
+[Pisi Linux Commandline Guide.pdf](http://www.mediafire.com/file/qy4bdlvmqd98c53/Pisi_Linux_Commandline_Guide.pdf<br />
 [Pisi Linux Commandline Guide.epub](http://www.mediafire.com/download/eaj53e09qcupvmc/Pisi_Linux_Commandline_Guide_-_Stefan_Gronewold(groni).epub)<br />
 [Pisi Linux Commandline Guide.mobi](http://www.mediafire.com/download/sybotn5hijzkp15/Pisi_Linux_Commandline_Guide_-_Stefan_Gronewold(groni).mobi)<br />
 <br />
